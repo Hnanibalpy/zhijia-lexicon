@@ -1,0 +1,27 @@
+id: mrc
+term: MRC
+aliases: [最小风险状态, Minimal Risk Condition]
+category: core-concept
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    最小风险状态（Minimal Risk Condition）：当系统失效或即将超出
+    ODD 且无人接管时，车辆被引导至的稳定、低风险状态，例如
+    减速靠边停车、开启双闪。L4/L5 要求系统自主达到 MRC；
+    L3 在驾驶员不响应接管请求时也须执行最小风险策略（MRM）。
+  sources:
+    - { std: "SAE J3016:2021", clause: "3.15" }
+    - { std: "UN R157 (ALKS)", clause: "MRM 条款" }
+
+industry_usage: >-
+  L2 级系统退出时通常直接"甩手"（报警+功能退出），
+  与 L3+ 的 MRM 有本质区别；部分车型"报警不接管则缓慢减速停车"
+  属于类 MRM 设计，但法规不要求 L2 具备。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: L3 准入与 UN R157 均要求最小风险机动能力。
+confused_with: [tor]
+related: [l-levels, tor, odd]

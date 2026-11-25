@@ -1,0 +1,27 @@
+id: odd
+term: ODD
+aliases: [设计运行域, 设计运行范围, 运行设计域]
+category: core-concept
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    Operational Design Domain：驾驶自动化系统被设计为可安全运行的
+    运行条件集合，包括但不限于道路类型、地理区域、速度区间、
+    天气光照、交通参与者类型等。
+  sources:
+    - { std: "SAE J3016:2021", clause: "3.19" }
+    - { std: "ISO 34503:2023《ODD 分类》", clause: "全文" }
+
+industry_usage: >-
+  车企宣传"全国都能开""无图全场景"本质是在声称 ODD 边界扩张，
+  但实际 ODD 限制（无标线道路退出、暴雨降级、施工路段接管）
+  极少在宣传中披露。核实 ODD 是评估任何智驾功能真实能力的第一性问题，
+  也是本库对比工具的锚点字段。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: L3 准入试点要求申报 ODD 并在超出时执行最小风险策略。
+confused_with: [ddt]
+related: [l-levels, ddt, mrc]

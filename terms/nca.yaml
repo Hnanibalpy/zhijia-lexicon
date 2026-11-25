@@ -1,0 +1,22 @@
+id: nca
+term: NCA
+aliases: [智驾领航辅助]
+category: nav-assist
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  华为对其领航辅助功能的商品名（Navigation Cruise Assist），属乾崑 ADS
+  智驾系统的功能之一，覆盖高速与城区场景。能力对标品类词 NOA。
+  搭载于问界、智界、享界、尊界、阿维塔等华为智选车与 HI 模式车型。
+oem_mappings:
+  - { brand: 华为鸿蒙智行, name: NCA, note: "乾崑 ADS 各版本均含此功能" }
+regulation:
+  in_regulation: false
+  note: 商品名，法规文本中不出现。
+confused_with: [noa, ads-huawei]
+related: [noa, ads-huawei, l-levels]

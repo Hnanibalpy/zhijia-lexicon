@@ -1,0 +1,27 @@
+id: ads-huawei
+term: 乾崑 ADS
+aliases: [华为ADS, HUAWEI ADS, 乾崑智驾]
+category: nav-assist
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  华为智驾系统商品名，原 HUAWEI ADS（Advanced Driving System），
+  2024 年起品牌升级为"乾崑智驾"，系统称乾崑 ADS，按代际迭代
+  （ADS 2.0 → 3.0 → 4）。功能层面对外使用 NCA（智驾领航辅助）。
+  搭载鸿蒙智行"五界"及阿维塔、深蓝等合作车型，
+  另有零部件供应商模式（HI/HI Plus）输出。
+marketing_note: >-
+  "ADS"缩写与标准术语 Automated Driving System 撞名，
+  但华为系统实为 L2 级辅助驾驶，是本库"缩写撞车"重点警示案例。
+oem_mappings:
+  - { brand: 华为, name: "乾崑 ADS", note: "功能名 NCA；版本号持续迭代" }
+regulation:
+  in_regulation: false
+  note: 商品名；缩写与标准术语 ADS（L3+ 专用）冲突，引用时需区分语境。
+confused_with: [ads, nca]
+related: [nca, ads, l-levels, noa]

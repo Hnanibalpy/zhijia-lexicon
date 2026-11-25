@@ -1,0 +1,28 @@
+id: ads
+term: ADS
+aliases: [自动驾驶系统, Automated Driving System]
+category: core-concept
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    自动驾驶系统（Automated Driving System）：能够持续执行全部
+    动态驾驶任务（DDT）的软硬件集合。该术语**专指 L3/L4/L5 级系统**，
+    不适用于 L1/L2 驾驶辅助系统。
+  sources:
+    - { std: "SAE J3016:2021", clause: "3.2" }
+    - { std: "ISO 34501", clause: "3.1" }
+
+industry_usage: >-
+  严重撞名区：华为智驾商品名"乾崑 ADS"（Advanced Driving System）
+  与标准术语 ADS 缩写相同但含义不同——前者为 L2 级辅助驾驶。
+  引用"ADS"时必须先确认语境：标准文献= L3+ 系统；华为语境=商品名。
+marketing_note: 缩写撞车是本库重点警示案例，引用与翻译时极易误导。
+oem_mappings:
+  - { brand: 华为, name: "乾崑 ADS", note: "商品名，非标准术语含义，见 ads-huawei" }
+regulation:
+  in_regulation: true
+  note: 标准术语已进入多项 ISO/国标引用体系。
+confused_with: [ads-huawei]
+related: [l-levels, ddt, ads-huawei]

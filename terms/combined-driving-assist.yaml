@@ -1,0 +1,29 @@
+id: combined-driving-assist
+term: 组合驾驶辅助
+aliases: [组合辅助驾驶]
+category: regulation
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    L2 级驾驶自动化的规范中文术语：系统同时持续执行横向与纵向
+    运动控制，但目标与事件探测响应（OEDR）仍由驾驶员与系统
+    共同完成，驾驶员全程监管并对行车安全负责。
+  sources:
+    - { std: "GB/T 40429-2021", clause: "第 5 章" }
+    - { std: "《智能网联汽车 组合驾驶辅助系统安全要求》（强制性国标报批稿）", clause: "2026-04 公示，建议 2027-01-01 实施" }
+
+industry_usage: >-
+  2025 年监管整顿后，车企发布会与官网宣传口径集体从
+  "智驾""高阶智驾""自动驾驶"回撤至"组合驾驶辅助""辅助驾驶"。
+  该词是当前中国法规语境下描述 L2 功能的**唯一安全用语**。
+marketing_note: >-
+  对消费者：看到车企改口别以为是功能缩水，是合规整改；
+  对从业者：写文案时用错词（"自动驾驶"）有真实法律后果。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 强制性国标以该词命名，2027 年实施后将成为强制口径。
+confused_with: [autonomous-driving-term, l-levels]
+related: [l-levels, autonomous-driving-term, ddt]

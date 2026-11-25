@@ -1,0 +1,24 @@
+id: had
+term: HAD
+aliases: [Xiaomi HAD, 小米智驾]
+category: nav-assist
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  小米汽车智驾系统商品名（Xiaomi Hyper Autonomous Driving），
+  搭载 SU7/YU7，支持无图城市领航。宣传曾用"端到端全场景智驾"。
+  注意缩写与英文 Had 撞词，检索噪音大。
+oem_mappings:
+  - { brand: 小米汽车, name: Xiaomi HAD, note: "SU7/YU7 全系" }
+regulation:
+  in_regulation: false
+  note: >-
+    商品名；全称含 Autonomous Driving 字样，按 2025 年宣传规范
+    存在规避使用"自动驾驶"字样的压力。
+confused_with: []
+related: [noa, l-levels, autonomous-driving-term]

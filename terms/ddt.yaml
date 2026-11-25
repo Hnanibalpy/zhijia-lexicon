@@ -1,0 +1,25 @@
+id: ddt
+term: DDT
+aliases: [动态驾驶任务]
+category: core-concept
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    Dynamic Driving Task：在道路交通中操作车辆所需的全部实时
+    操作与战术功能，包括横向控制、纵向控制、目标与事件检测响应
+    （OEDR），不包括行程规划等战略功能。
+  sources:
+    - { std: "SAE J3016:2021", clause: "3.7" }
+
+industry_usage: >-
+  "谁执行 DDT"是分级的本质判据：L2 是人机共驾（人仍负责 OEDR），
+  L3 起系统承担全部 DDT（限定 ODD 内）。理解 DDT 才能看穿
+  "系统开了人就能玩手机"这类危险误解。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB/T 40429-2021 采用同源定义。
+confused_with: [odd]
+related: [l-levels, odd, tor]

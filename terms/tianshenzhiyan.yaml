@@ -1,0 +1,23 @@
+id: tianshenzhiyan
+term: 天神之眼
+aliases: [DiPilot, 比亚迪天神之眼]
+category: nav-assist
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  比亚迪智驾系统商品名，2025 年起全系标配并分三档：
+  天神之眼 A（三激光雷达，仰望）、B（激光雷达，腾势/汉唐高配）、
+  C（三目视觉，主流走量车型）。对应英文体系名 DiPilot。
+  "智驾平权"营销战役核心词——高阶辅助驾驶下放至 10 万级车型。
+oem_mappings:
+  - { brand: 比亚迪, name: "天神之眼 A / B / C", note: "档位=硬件配置，能力边界差异大" }
+regulation:
+  in_regulation: false
+  note: 商品名。
+confused_with: []
+related: [noa, l-levels, qianli-haohan]

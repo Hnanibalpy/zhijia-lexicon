@@ -1,0 +1,27 @@
+id: sotif
+term: SOTIF
+aliases: [预期功能安全, 功能安全之预期安全]
+category: core-concept
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: >-
+    预期功能安全（Safety of the Intended Functionality）：
+    针对"系统无故障但因功能局限/可预见的误用导致危害"的安全范畴。
+    与 ISO 26262（管故障）互补——SOTIF 管"没坏但做不到"，
+    例如感知漏检异形障碍物、对交警手势不响应。
+  sources:
+    - { std: "ISO 21448:2022", clause: "全文" }
+    - { std: "GB/T 34590（引用 26262 体系）", clause: "-" }
+
+industry_usage: >-
+  智驾事故分析的核心框架：多数辅助驾驶事故不是"车坏了"，
+  而是 SOTIF 问题（已知局限+用户误用）。车企宣传"零接管"
+  与 SOTIF 承认的长尾局限天然冲突。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 强标报批稿对预期功能安全提出验证要求。
+confused_with: []
+related: [l-levels, odd]

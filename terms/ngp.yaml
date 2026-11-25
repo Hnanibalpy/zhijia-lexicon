@@ -1,0 +1,21 @@
+id: ngp
+term: NGP
+aliases: [XNGP, 小鹏领航辅助]
+category: nav-assist
+status: verified
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  小鹏汽车对其领航辅助功能的商品名，Navigation Guided Pilot。
+  早期分高速 NGP 与城市 NGP，后整合为全场景 XNGP。能力对标品类词 NOA。
+oem_mappings:
+  - { brand: 小鹏, name: NGP / XNGP, note: "搭载 G6/G9/P7i/X9 等车型" }
+regulation:
+  in_regulation: false
+  note: 商品名，法规文本中不出现；规范口径下应表述为"组合驾驶辅助"。
+confused_with: [noa]
+related: [noa, l-levels]

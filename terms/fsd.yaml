@@ -1,0 +1,29 @@
+id: fsd
+term: FSD
+aliases: [Full Self-Driving, 完全自动驾驶, 特斯拉FSD]
+category: nav-assist
+status: contested
+last_reviewed: 2026-11-25
+
+std_definition:
+  text: ""
+  sources: []
+
+industry_usage: >-
+  特斯拉高阶辅助驾驶包 Full Self-Driving (Supervised)。
+  争议点：名称含"Full Self-Driving"，但实际为 L2 级辅助驾驶，
+  要求驾驶员全程监督。美国 DMV 及多起诉讼指控其命名误导；
+  特斯拉官方已加 (Supervised) 后缀。中国市场受数据与测绘监管约束，
+  功能开放节奏与北美不同，国内宣传资料中多称"智能辅助驾驶"。
+marketing_note: >-
+  全球范围内"命名与实际等级差距最大"的标志性案例，
+  是本库"营销名与能力对齐"存在的理由之一。
+oem_mappings:
+  - { brand: 特斯拉, name: "FSD (Supervised)", note: "另有两档：AP 基础版、EAP 增强版" }
+regulation:
+  in_regulation: false
+  note: >-
+    中国广告法及 2025 年宣传规范下，该直译名不可用于国内宣传；
+    美国市场亦因命名面临监管与诉讼压力。
+confused_with: [noa, l-levels, autonomous-driving-term]
+related: [noa, l-levels, autonomous-driving-term]
