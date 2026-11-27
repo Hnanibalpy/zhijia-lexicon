@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520">
+  <rect width="1600" height="520" fill="#15181d"/>
+  <!-- 顶部信息行 -->
+  <g font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="22" fill="#8a8578" letter-spacing="6">
+    <text x="80" y="72">ZHIJIA LEXICON</text>
+    <text x="800" y="72" text-anchor="middle">第 001 期 · 持续收录</text>
+    <text x="1520" y="72" text-anchor="end">2026 年 11 月</text>
+  </g>
+  <line x1="80" y1="96" x2="1520" y2="96" stroke="#d8d2c4" stroke-width="2"/>
+  <!-- 主刊头 -->
+  <text x="800" y="280" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="128" font-weight="900" fill="#e9e4d8" letter-spacing="18">智驾术语对齐库</text>
+  <text x="800" y="346" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',serif" font-size="28" fill="#8a8578" letter-spacing="24">澄 清 与 对 齐</text>
+  <!-- 三线对齐 chips -->
+  <g font-family="'Noto Serif SC','Songti SC',serif" font-size="26">
+    <rect x="420" y="392" width="220" height="52" fill="none" stroke="#d8d2c4" stroke-width="2"/>
+    <text x="530" y="428" text-anchor="middle" fill="#e9e4d8">车企营销名词</text>
+    <text x="684" y="430" text-anchor="middle" fill="#d96a4a" font-size="34" font-weight="700">↔</text>
+    <rect x="728" y="392" width="180" height="52" fill="none" stroke="#d8d2c4" stroke-width="2"/>
+    <text x="810" y="430" text-anchor="middle" fill="#e9e4d8">通用能力</text>
+    <text x="952" y="430" text-anchor="middle" fill="#d96a4a" font-size="34" font-weight="700">↔</text>
+    <rect x="996" y="392" width="180" height="52" fill="none" stroke="#d8d2c4" stroke-width="2"/>
+    <text x="1086" y="430" text-anchor="middle" fill="#e9e4d8">法规等级</text>
+  </g>
+  <!-- 底部双细线 -->
+  <line x1="80" y1="480" x2="1520" y2="480" stroke="#d8d2c4" stroke-width="4"/>
+  <line x1="80" y1="490" x2="1520" y2="490" stroke="#d8d2c4" stroke-width="1.5"/>
+</svg>
