@@ -1,43 +1,20 @@
-<div align="center">
+# 智驾术语对齐库 zhijia-lexicon
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="智驾术语对齐库" src="assets/banner-light.svg" width="100%">
-</picture>
+智驾名词层出不穷、鱼龙混杂。本库做一件事：**澄清与对齐**。
 
-**智驾名词层出不穷、鱼龙混杂——本库做一件事：澄清与对齐。**
+- 车企营销名词 ↔ 通用能力 ↔ 法规等级，三方对齐
+- 每个词条标注依据（标准条款号 / 官方资料 / 行业惯用），没有依据标"待考"
+- 营销造词直接标 `contested`，写明争议双方依据
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-c8341f.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![词条数](https://img.shields.io/badge/词条-21-1a1a18.svg)](./terms)
-[![状态](https://img.shields.io/badge/状态-持续收录-8a8172.svg)](./inbox)
+## 结构
 
-</div>
+```
+terms/          词条，一词一文件（YAML）
+SCHEMA.md       词条字段定义、状态机、收录/枪毙标准
+inbox/          新词雷达捕获的候选词（待人工周审）
+```
 
-同一个领航辅助功能，小鹏叫 NGP、华为叫 NCA、蔚来叫 NOP、极氪叫 NZP；"L2.9"这类**虚构分级**在发布会横行；"自动驾驶"在广告法语境下是高危禁词。
-
-本库以**一词一文件**的结构化数据（YAML）收录智驾名词，每个词条回答四个问题：
-
-> **标准怎么说** · **行业实际怎么用** · **车企管它叫什么** · **法规什么态度**
-
-## 精选词条
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terms-wall-dark.svg">
-  <img alt="精选词条" src="assets/terms-wall-light.svg" width="100%">
-</picture>
-</div>
-
-[NOA](./terms/noa.yaml) · [FSD](./terms/fsd.yaml) · [L2.9](./terms/l29.yaml) · [自动驾驶](./terms/autonomous-driving-term.yaml) · [组合驾驶辅助](./terms/combined-driving-assist.yaml) · [ADS](./terms/ads.yaml) —— 完整目录见 [terms/](./terms)。
-
-## 收录原则
-
-- **可核查是底线**：没有标准条款或官方资料支撑的定义，标 `draft`（待考）
-- **营销造词直接标 `contested`**：写明争议双方依据，不和稀泥
-- **弃用词不删除**：标 `deprecated` 并指向继任词，历史是数据
-- **枪毙也是内容**：被判定为营销噪音的词记入 [inbox/rejected.md](./inbox/rejected.md) 并注明理由
-
-## 词条状态机
+## 词条状态
 
 | 状态 | 含义 |
 |---|---|
@@ -46,13 +23,9 @@
 | `contested` | 有争议，已写明各方依据 |
 | `deprecated` | 已弃用/改名，指向继任词 |
 
-## 参与贡献
+## 贡献
 
-发现错误请提 Issue 或 PR，附上依据（标准条款号 / 官方链接）——没有依据的修改不合并。
-收录流程与写作纪律见 [CONTRIBUTING.md](./CONTRIBUTING.md)，字段定义见 [SCHEMA.md](./SCHEMA.md)。
+发现错误直接提 Issue 或 PR。审核标准见 SCHEMA.md：
+**可核查是底线**——每个定义必须能指回标准条款或公开官方资料。
 
----
-
-<div align="center">
-<sub>收录原则：可核查是底线 · License <a href="./LICENSE">CC BY-SA 4.0</a></sub>
-</div>
+License: CC BY-SA 4.0
