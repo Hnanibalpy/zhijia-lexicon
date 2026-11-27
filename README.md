@@ -21,16 +21,14 @@
 
 ## 精选词条
 
-| 词条 | 状态 | 看点 |
-|---|---|---|
-| [NOA](./terms/noa.yaml) | `verified` | 品类词源头，6 家车企换皮名对照 |
-| [FSD](./terms/fsd.yaml) | `contested` | 命名与实际等级差距最大的全球案例 |
-| [L2.9](./terms/l29.yaml) | `contested` | 无任何标准依据的营销造级，祛魅标杆 |
-| [自动驾驶](./terms/autonomous-driving-term.yaml) | `contested` | 广告法第 28 条适用，全行业最贵的词 |
-| [组合驾驶辅助](./terms/combined-driving-assist.yaml) | `verified` | 2027 强标实施后的唯一合规口径 |
-| [ADS](./terms/ads.yaml) | `verified` | 标准术语（L3+）与华为商品名撞名警示 |
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terms-wall-dark.svg">
+  <img alt="精选词条" src="assets/terms-wall-light.svg" width="100%">
+</picture>
+</div>
 
-完整目录见 [terms/](./terms)。
+[NOA](./terms/noa.yaml) · [FSD](./terms/fsd.yaml) · [L2.9](./terms/l29.yaml) · [自动驾驶](./terms/autonomous-driving-term.yaml) · [组合驾驶辅助](./terms/combined-driving-assist.yaml) · [ADS](./terms/ads.yaml) —— 完整目录见 [terms/](./terms)。
 
 ## 收录原则
 
