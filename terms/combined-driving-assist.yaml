@@ -22,5 +22,9 @@ oem_mappings: []
 regulation:
   in_regulation: true
   note: 强制性国标以该词命名，建议 2027-01-01 实施。
+evolution:
+  - { date: "2021-08", event: "GB/T 40429-2021 定义该术语" }
+  - { date: "2025-04", event: "工信部会议规范宣传用语，车企陆续改用该词" }
+  - { date: "2026-04", event: "强制性国标报批稿公示，以该词命名" }
 confused_with: [autonomous-driving-term, l-levels]
 related: [l-levels, autonomous-driving-term, ddt]

@@ -20,5 +20,7 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2025-02", event: "发布天神之眼，宣布全系标配，按硬件分 A/B/C 三档" }
 confused_with: []
 related: [noa, l-levels, qianli-haohan]

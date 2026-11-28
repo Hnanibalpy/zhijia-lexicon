@@ -22,5 +22,7 @@ oem_mappings: []
 regulation:
   in_regulation: true
   note: L3 准入试点对接管提前量与 HMI 有明确要求。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 首版引入（transition demand）" }
 confused_with: [mrc]
 related: [l-levels, ddt, mrc]

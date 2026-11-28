@@ -18,5 +18,8 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2021-04", event: "随 HUAWEI ADS 首次亮相，领航功能命名 NCA" }
+  - { date: "2024-04", event: "品牌升级为乾崑智驾，NCA 名称沿用" }
 confused_with: [noa, ads-huawei]
 related: [noa, ads-huawei, l-levels]

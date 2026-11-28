@@ -20,5 +20,8 @@ oem_mappings: []
 regulation:
   in_regulation: false
   note: 未出现在任何标准与法规文本中。
+evolution:
+  - { date: "2023", event: "开始出现在车企宣传物料中" }
+  - { date: "2025-04", event: "宣传规范后，官方物料中此类表述减少" }
 confused_with: [l-levels]
 related: [l-levels, odd, autonomous-driving-term]

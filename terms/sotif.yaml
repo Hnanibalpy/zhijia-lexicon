@@ -23,5 +23,8 @@ oem_mappings: []
 regulation:
   in_regulation: true
   note: 强标报批稿对预期功能安全提出验证要求。
+evolution:
+  - { date: "2019", event: "ISO 21448:2019 首版发布，确立该术语" }
+  - { date: "2022", event: "ISO 21448:2022 第二版发布" }
 confused_with: []
 related: [l-levels, odd]

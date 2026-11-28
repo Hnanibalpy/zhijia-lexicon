@@ -19,5 +19,8 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2022-09", event: "随理想 L8/L9 发布，智驾平台命名 AD Max / AD Pro" }
+  - { date: "2024-07", event: "AD Max 全量推送无图城市 NOA" }
 confused_with: [ads-huawei]
 related: [noa, l-levels]

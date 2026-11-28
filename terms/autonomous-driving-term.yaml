@@ -26,5 +26,9 @@ regulation:
     《广告法》第二十八条适用；2025 年市监总局、工信部宣传规范
     （征求意见稿）要求使用规范术语；"无人驾驶"在道路运输法规中
     另有特定含义。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 确立分级术语体系" }
+  - { date: "2021-08", event: "GB/T 40429-2021 发布，中文规范术语确立" }
+  - { date: "2025-04", event: "公安部道研中心发文，明确将 L2 表述为“自动驾驶”涉嫌违反广告法" }
 confused_with: [combined-driving-assist, l-levels]
 related: [l-levels, combined-driving-assist, fsd]

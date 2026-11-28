@@ -29,5 +29,9 @@ regulation:
   note: >-
     GB/T 40429-2021 为国家推荐性标准；强制性国标《智能网联汽车
     组合驾驶辅助系统安全要求》报批稿已公示（建议 2027-01-01 实施）。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 首版发布，确立六级分级框架" }
+  - { date: "2021-08", event: "GB/T 40429-2021 发布（2022-03-01 实施）" }
+  - { date: "2023-11", event: "四部委启动 L3/L4 准入与上路通行试点" }
 confused_with: [l29]
 related: [odd, ddt, mrc, tor, l29, combined-driving-assist]

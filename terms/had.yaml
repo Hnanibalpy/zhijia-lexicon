@@ -17,5 +17,8 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2024-03", event: "随 SU7 发布，智驾系统初期称 Xiaomi Pilot" }
+  - { date: "2025", event: "更名 Xiaomi HAD（Hyper Autonomous Driving）" }
 confused_with: []
 related: [noa, l-levels]

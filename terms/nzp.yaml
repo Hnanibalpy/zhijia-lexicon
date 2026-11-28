@@ -20,5 +20,8 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2022", event: "高速 NZP 开始推送" }
+  - { date: "2025-03", event: "吉利集团发布“千里浩瀚”统一命名体系，极氪自研分支称“浩瀚智驾”" }
 confused_with: [noa, qianli-haohan]
 related: [noa, qianli-haohan, l-levels]

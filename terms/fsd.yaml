@@ -24,5 +24,11 @@ regulation:
   note: >-
     商品名，未出现在中国法规文本中。按 2025 年宣传规范，
     国内宣传资料中该名称不直译使用。
+evolution:
+  - { date: "2016-10", event: "FSD 作为付费选项随 Autopilot 2.0 硬件推出" }
+  - { date: "2020-10", event: "FSD Beta 向部分用户推送" }
+  - { date: "2022-05", event: "美国加州 DMV 就该命名提起行政指控" }
+  - { date: "2024-01", event: "官方名称增加 (Supervised) 后缀" }
+  - { date: "2025-02", event: "在中国市场推送相关功能，官方中文物料称“智能辅助驾驶”" }
 confused_with: [noa, l-levels, autonomous-driving-term]
 related: [noa, l-levels, autonomous-driving-term]

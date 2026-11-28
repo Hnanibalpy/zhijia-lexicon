@@ -24,5 +24,8 @@ oem_mappings:
 regulation:
   in_regulation: true
   note: 标准术语，被多项 ISO 及国标文件引用。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
+  - { date: "2022", event: "ISO 34501:2022 发布，术语进入场景测试标准体系" }
 confused_with: [ads-huawei]
 related: [l-levels, ddt, ads-huawei]

@@ -29,6 +29,10 @@ regulation:                  # 法规状态
   in_regulation: false       # 该词是否已进入法规/强标文本
   note: "……"               # 只引法规原文与官方表述，不解读立场
 
+evolution:                   # 名词与含义的演进（可选，无据不编）
+  - date: "2021-08"          # 时间点，粒度到月或年
+    event: "……"            # 该时间点的命名/含义/法规状态变化，须有公开来源
+
 confused_with: [ads]         # 易混淆词条 id
 related: [odd, ddt]          # 相关词条 id
 ```

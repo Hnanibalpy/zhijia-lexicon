@@ -18,5 +18,9 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2020-10", event: "NOP 推送上车" }
+  - { date: "2021-01", event: "NIO Day 发布 NAD（NIO Autonomous Driving）体系概念" }
+  - { date: "2022-12", event: "增强版 NOP+ 推送" }
 confused_with: [noa]
 related: [noa, l-levels, autonomous-driving-term]

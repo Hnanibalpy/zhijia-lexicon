@@ -20,5 +20,7 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2025-03", event: "吉利集团发布千里浩瀚统一智驾命名体系（H1-H9）" }
 confused_with: [nzp]
 related: [nzp, noa, l-levels]

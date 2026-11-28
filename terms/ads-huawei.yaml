@@ -22,5 +22,10 @@ oem_mappings:
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2021-04", event: "HUAWEI ADS 首次亮相（极狐阿尔法 S HI 版）" }
+  - { date: "2023-04", event: "ADS 2.0 发布，提出不依赖高精地图方案" }
+  - { date: "2024-04", event: "品牌升级为“乾崑智驾”" }
+  - { date: "2025-04", event: "乾崑 ADS 4 发布" }
 confused_with: [ads, nca]
 related: [nca, ads, l-levels, noa]

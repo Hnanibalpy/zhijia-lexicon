@@ -21,5 +21,8 @@ oem_mappings: []
 regulation:
   in_regulation: true
   note: GB/T 40429-2021 采用同源定义。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
+  - { date: "2021-08", event: "GB/T 40429-2021 采用同源定义" }
 confused_with: [odd]
 related: [l-levels, odd, tor]

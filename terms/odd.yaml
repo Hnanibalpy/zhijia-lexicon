@@ -22,5 +22,8 @@ oem_mappings: []
 regulation:
   in_regulation: true
   note: L3/L4 准入试点要求申报 ODD。
+evolution:
+  - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
+  - { date: "2023", event: "ISO 34503:2023 发布，专门规范 ODD 分类" }
 confused_with: [ddt]
 related: [l-levels, ddt, mrc]
