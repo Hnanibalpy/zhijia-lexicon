@@ -1,0 +1,32 @@
+id: nav-pilot-cdas
+term: 领航组合驾驶辅助系统
+aliases:
+  zh: [领航辅助系统]
+  en: [Navigation-assist Combined Driving Assistance System]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 47955-2026"
+    clause: "3.1.3"
+    text: >-
+      除基础单车道、基础多车道及泊车类组合驾驶辅助系统外，
+      在 A 类和/或 B 类道路环境下持续执行车辆横向和纵向运动控制，
+      辅助驾驶员执行部分动态驾驶任务的组合驾驶辅助系统。
+    note: GB 47955-2026 将组合驾驶辅助系统分为基础单车道、基础多车道、领航、泊车四类，彼此视为独立系统
+
+industry_usage: >-
+  市场词"NOA / 领航辅助"（含各家商品名 NGP/NCA/NOP/NZP 等）
+  在强制性国标中的对应范畴即本类。GB 47955-2026 中
+  "A 类道路环境"指高速公路及快速路，"B 类道路环境"指其他道路，
+  与市场词"高速 NOA / 城区 NOA"的场景划分大致对应。
+  基础单车道类大致对应 ACC+LCC 组合，基础多车道类大致对应
+  打灯变道（ALC）功能。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 47955-2026 已发布、待实施，该分类为强制性国标口径。
+evolution:
+  - { date: "2026", event: "GB 47955-2026 发布，确立组合驾驶辅助系统四分类" }
+confused_with: [noa]
+related: [combined-driving-assist, noa, odd, l-levels, parking-cdas]

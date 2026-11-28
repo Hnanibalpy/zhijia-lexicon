@@ -1,0 +1,34 @@
+id: odc
+term: ODC
+aliases:
+  zh: [设计运行条件]
+  en: [Operational Design Condition]
+category: core-concept
+domain: 标准
+
+std_definition:
+  - std: "GB/T 40429-2021"
+    clause: "2.12"
+    text: >-
+      设计运行条件：设计运行范围（ODD）、车辆状态、驾乘人员状态
+      及其他必要条件的总称。
+  - std: "GB 47955-2026"
+    clause: "3.16"
+    text: "沿用 GB/T 40429-2021 2.12 定义。"
+  - std: "GB 44721-2026"
+    clause: "3.11"
+    text: "沿用 GB/T 40429-2021 2.12 定义。"
+
+industry_usage: >-
+  ODD 的上位概念：ODD 只管外部环境（道路、天气、光照），
+  ODC 把车辆自身状态与驾乘人员状态也纳入。
+  评估一项功能"什么条件下可用"时，完整的答案是 ODC 而不只是 ODD。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 已进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标。
+evolution:
+  - { date: "2021-08", event: "GB/T 40429-2021 定义该术语" }
+  - { date: "2026", event: "进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标" }
+confused_with: [odd]
+related: [odd, l-levels, ddt]

@@ -1,0 +1,32 @@
+id: rmf
+term: 风险减缓功能
+aliases:
+  zh: [RMF]
+  en: [Risk Mitigation Function, RMF]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 47955-2026"
+    clause: "3.9"
+    text: >-
+      驾驶员持续不响应脱离提示/警告时，系统在一定时间内持续执行
+      车辆横向和纵向运动控制，辅助将车辆停在目标停车区域内的功能。
+  - std: "WD 2025005898（征求意见稿）"
+    clause: "3.5"
+    text: "泊车组合驾驶辅助系统中沿用同一定义。"
+
+industry_usage: >-
+  L2 强标体系中的最小风险机制，与 L3+ 体系的
+  "介入请求 → 接管 → MRM 最小风险策略"（见 tor、mrm）对应，
+  但机制不同：RMF 不要求驾驶员完成接管，由系统辅助停车。
+  市场上部分车型"报警不接管则缓慢减速停车"的设计
+  大致对应该功能范畴。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 47955-2026 已发布、待实施。
+evolution:
+  - { date: "2026", event: "GB 47955-2026 发布，RMF 成为 L2 组合驾驶辅助强制要求" }
+confused_with: [mrc, mrm]
+related: [driver-disengagement, mrc, mrm, combined-driving-assist]

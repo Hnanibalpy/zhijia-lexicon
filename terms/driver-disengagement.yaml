@@ -1,0 +1,34 @@
+id: driver-disengagement
+term: 驾驶员脱离
+aliases:
+  zh: [脱手, 脱眼]
+  en: [Driver Disengagement]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 47955-2026"
+    clause: "3.10"
+    text: >-
+      系统确认的驾驶员当前无法安全执行相应动态驾驶任务的状态，
+      包括手部脱离和视线脱离。
+  - std: "WD 2025005898《泊车组合驾驶辅助系统安全要求》（征求意见稿）"
+    clause: "3.14"
+    text: "同名术语在泊车强标征求意见稿中仅指视线脱离。"
+    note: 跨标准定义范围不一致的典型案例：行车域含手部+视线，泊车域仅视线
+
+industry_usage: >-
+  L2 强标体系围绕驾驶员脱离构建人机交互要求：
+  HOR 手握转向盘提示、EOR 视线回归提示、DCA 立即控制警告、
+  RMF 风险减缓功能（见 rmf）。北美市场的"脱手驾驶"
+  （Hands-free，如 Super Cruise / BlueCruise）允许手部脱离，
+  其监测对象为视线，与 GB 47955-2026 的默认要求存在差异，
+  具体以各车型申报的设计运行条件为准。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 47955-2026 已发布、待实施；泊车强标征求意见稿定义范围不同，报批稿发布后需复核。
+evolution:
+  - { date: "2026", event: "GB 47955-2026 发布，确立手部+视线双脱离定义" }
+confused_with: [tor]
+related: [rmf, combined-driving-assist, tor]

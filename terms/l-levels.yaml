@@ -4,17 +4,26 @@ aliases:
   zh: [自动驾驶分级]
   en: [L0-L5, SAE Levels, Driving Automation Levels]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    将驾驶自动化分为 0-5 级：L0 应急辅助、L1 部分驾驶辅助、
-    L2 组合驾驶辅助（系统执行横向+纵向控制，驾驶员全程监管并担责）、
-    L3 有条件自动驾驶（系统在 ODD 内执行全部 DDT，发出接管请求时
-    驾驶员须接管）、L4 高度自动驾驶（ODD 内无需接管，系统可自主
-    达到最小风险状态）、L5 完全自动驾驶（无 ODD 限制）。
-  sources:
-    - { std: "GB/T 40429-2021《汽车驾驶自动化分级》", clause: "第 4、5 章" }
-    - { std: "SAE J3016:2021", clause: "Taxonomy" }
+  - std: "GB/T 40429-2021《汽车驾驶自动化分级》"
+    clause: "第 4、5 章"
+    text: >-
+      将驾驶自动化分为 0-5 级：L0 应急辅助、L1 部分驾驶辅助、
+      L2 组合驾驶辅助（系统执行横向+纵向控制，驾驶员全程监管并担责）、
+      L3 有条件自动驾驶（系统在 ODD 内执行全部 DDT，发出接管请求时
+      驾驶员须接管）、L4 高度自动驾驶（ODD 内无需接管，系统可自主
+      达到最小风险状态）、L5 完全自动驾驶（无 ODD 限制）。
+  - std: "GB 44721-2026"
+    clause: "3.4 / 3.5"
+    text: >-
+      3 级自动驾驶功能：有 ODD 限制且需要后援用户的自动驾驶功能；
+      4 级自动驾驶功能：有 ODD 限制且不需要后援用户的自动驾驶功能。
+    note: 强制性国标用"是否需要后援用户"作为 L3/L4 的分水岭表述
+  - std: "SAE J3016:2021"
+    clause: "Taxonomy"
+    text: "国际同源分级框架，GB/T 40429-2021 参照制定。"
 
 industry_usage: >-
   国内媒体与车企通常把搭载 L2 级功能的车型表述为具备"智驾"能力。
@@ -26,12 +35,11 @@ industry_usage: >-
 oem_mappings: []
 regulation:
   in_regulation: true
-  note: >-
-    GB/T 40429-2021 为国家推荐性标准；强制性国标《智能网联汽车
-    组合驾驶辅助系统安全要求》报批稿已公示（建议 2027-01-01 实施）。
+  note: GB/T 40429-2021 为国家推荐性标准；GB 47955-2026（L2）与 GB 44721-2026（L3/L4）两项强制性国标已发布、待实施。
 evolution:
   - { date: "2014-01", event: "SAE J3016 首版发布，确立六级分级框架" }
   - { date: "2021-08", event: "GB/T 40429-2021 发布（2022-03-01 实施）" }
   - { date: "2023-11", event: "四部委启动 L3/L4 准入与上路通行试点" }
+  - { date: "2026", event: "GB 47955-2026 / GB 44721-2026 两项强制性国标发布" }
 confused_with: [l29]
 related: [odd, ddt, mrc, tor, l29, combined-driving-assist]

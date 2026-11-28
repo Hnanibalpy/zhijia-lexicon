@@ -2,29 +2,33 @@ id: mrc
 term: MRC
 aliases:
   zh: [最小风险状态]
-  en: [Minimal Risk Condition, MRM, Minimal Risk Maneuver]
+  en: [Minimal Risk Condition]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    最小风险状态（Minimal Risk Condition）：当系统失效或即将超出
-    ODD 且无人接管时，车辆被引导至的稳定、低风险状态，例如
-    减速靠边停车、开启危险警告灯。L4/L5 要求系统自主达到 MRC；
-    L3 在驾驶员不响应接管请求时须执行最小风险机动（MRM）。
-  sources:
-    - { std: "SAE J3016:2021", clause: "3.15" }
-    - { std: "UN R157 (ALKS)", clause: "MRM 条款" }
+  - std: "SAE J3016:2021"
+    clause: "3.15"
+    text: >-
+      最小风险状态：当系统失效或即将超出 ODD 且无人接管时，
+      车辆被引导至的稳定、低风险状态。L4/L5 要求系统自主达到 MRC；
+      L3 在驾驶员不响应接管请求时须执行最小风险机动（MRM）。
+  - std: "GB 44721-2026"
+    clause: "3.21"
+    text: "最小风险状态：尽可能降低碰撞风险的稳定且静止的车辆状态。"
+    note: 配套术语 MRM（最小风险策略）见 3.22 与词条 mrm
 
 industry_usage: >-
   L2 级系统退出时通常为告警加功能退出，法规不要求 L2 具备
-  最小风险机动能力；部分 L2 车型在驾驶员不响应告警时执行
-  缓慢减速停车，属于厂商自选设计。
+  最小风险机动能力；GB 47955-2026 对 L2 规定的对应机制是
+  RMF 风险减缓功能（见 rmf），与 L3+ 的 MRM/MRC 链条机制不同。
 oem_mappings: []
 regulation:
   in_regulation: true
-  note: L3 准入试点与 UN R157 均要求最小风险机动能力。
+  note: 已进入 GB 44721-2026 强制性国标；L3 准入试点与 UN R157 均要求最小风险机动能力。
 evolution:
   - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
   - { date: "2021-01", event: "UN R157（ALKS）生效，MRM 成为首个量产 L3 的强制要求" }
-confused_with: [tor]
-related: [l-levels, tor, odd]
+  - { date: "2026", event: "进入 GB 44721-2026 强制性国标" }
+confused_with: [tor, rmf]
+related: [l-levels, tor, odd, mrm, rmf]

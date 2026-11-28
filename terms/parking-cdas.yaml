@@ -1,0 +1,34 @@
+id: parking-cdas
+term: 泊车组合驾驶辅助系统
+aliases:
+  zh: [泊车辅助系统]
+  en: [Parking Combined Driving Assistance System]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "WD 2025005898《智能网联汽车 泊车组合驾驶辅助系统安全要求》（征求意见稿）"
+    clause: "3.1"
+    text: >-
+      以泊车为目的持续执行 DDT 中车辆横向和纵向运动控制，并具备
+      相适应的部分目标和事件探测与响应能力的软硬件系统。
+      分基础、增强、近距三类：基础类——驾驶员在驾驶位上，
+      辅助执行泊入/泊出；增强类——增加泊车巡航功能；
+      近距类——驾驶员可在最大设计操作距离内不在驾驶位，
+      辅助执行泊入和泊出。
+    note: 最大设计操作距离（3.33）：近距系统保持激活状态时允许的终端设备到车辆外轮廓最近点的最大距离
+
+industry_usage: >-
+  市场上的 APA 自动泊车、遥控泊车（RPA）、记忆泊车（HPA）等
+  产品名大致落入三类范畴；其中"人在车外的遥控/记忆泊车"
+  对应近距类，其监管约束参数为"最大设计操作距离"。
+  欧洲法规侧的对应约束见 UN R79 对遥控泊车的距离限制（≤6m）。
+  L3/L4 泊车见词条 aps。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: WD 2025005898 尚处征求意见阶段，条款编号与内容可能变动，报批稿发布后需复核。
+evolution:
+  - { date: "2026", event: "《泊车组合驾驶辅助系统安全要求》强标征求意见" }
+confused_with: [aps]
+related: [combined-driving-assist, aps, driver-disengagement, odd]

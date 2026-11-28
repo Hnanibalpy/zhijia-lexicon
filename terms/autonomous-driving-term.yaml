@@ -4,14 +4,21 @@ aliases:
   zh: [无人驾驶, 智能驾驶, 智驾]
   en: [Autonomous Driving, Self-driving]
 category: regulation
+domain: 标准
 
 std_definition:
-  text: >-
-    按 GB/T 40429-2021，"自动驾驶"相关术语在标准语境下对应
-    L3 及以上等级（L3 有条件自动驾驶、L4 高度自动驾驶、
-    L5 完全自动驾驶）；L0-L2 统称为"驾驶辅助"。
-  sources:
-    - { std: "GB/T 40429-2021", clause: "第 5 章" }
+  - std: "GB/T 40429-2021"
+    clause: "第 5 章"
+    text: >-
+      按 GB/T 40429-2021，"自动驾驶"相关术语在标准语境下对应
+      L3 及以上等级（L3 有条件自动驾驶、L4 高度自动驾驶、
+      L5 完全自动驾驶）；L0-L2 统称为"驾驶辅助"。
+  - std: "GB 44721-2026"
+    clause: "3.1 / 3.4 / 3.5"
+    text: >-
+      强制性国标在 L3/L4 语境下使用"自动驾驶系统（ADS）"
+      "3 级自动驾驶功能""4 级自动驾驶功能"等规范表述，
+      不对 L2 功能使用"自动驾驶"字样。
 
 industry_usage: >-
   日常语境中，"智驾""智能驾驶"被广泛用于指称搭载 L2 级功能的
@@ -30,5 +37,6 @@ evolution:
   - { date: "2014-01", event: "SAE J3016 确立分级术语体系" }
   - { date: "2021-08", event: "GB/T 40429-2021 发布，中文规范术语确立" }
   - { date: "2025-04", event: "公安部道研中心发文，明确将 L2 表述为“自动驾驶”涉嫌违反广告法" }
+  - { date: "2026", event: "GB 44721-2026 发布，L3/L4 语境的“自动驾驶”进入强制性国标" }
 confused_with: [combined-driving-assist, l-levels]
-related: [l-levels, combined-driving-assist, fsd]
+related: [l-levels, combined-driving-assist, fsd, ads]

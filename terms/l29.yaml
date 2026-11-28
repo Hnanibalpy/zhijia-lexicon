@@ -4,6 +4,7 @@ aliases:
   zh: [L2.9级]
   en: [L2.5, L2.999, L2+, L2++]
 category: regulation
+domain: 市场
 
 std_definition:
   text: ""  # GB/T 40429-2021 与 SAE J3016 均只定义整数等级，无该词定义

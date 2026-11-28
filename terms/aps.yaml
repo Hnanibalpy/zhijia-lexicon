@@ -1,0 +1,30 @@
+id: aps
+term: 自动泊车系统
+aliases:
+  zh: [APS]
+  en: [Automated Parking System, APS]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "WD 2025009048《智能网联汽车 自动泊车系统安全要求》（征求意见稿）"
+    clause: "3.1 / 3.3 / 3.4"
+    text: >-
+      具备以泊车为目的持续执行全部动态驾驶任务能力的车辆硬件和
+      软件共同组成的系统。3 级自动泊车功能：有 ODD 限制且需要
+      后援用户；4 级自动泊车功能：有 ODD 限制且不需要后援用户。
+    note: 术语体系引用 GB 44721-2026，与行车域 ADS 同构
+
+industry_usage: >-
+  泊车场景的 L3/L4 系统规范名。市场上的"记忆泊车""代客泊车
+  （AVP）"等产品名尚无标准对应，其与 APS 分级的关系取决于
+  各家功能的 ODD 与后援配置，需逐一核实。对应 L2 泊车辅助的
+  强标为《泊车组合驾驶辅助系统安全要求》（见 parking-cdas）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: WD 2025009048 尚处征求意见阶段，条款编号与内容可能变动，报批稿发布后需复核。
+evolution:
+  - { date: "2026", event: "《自动泊车系统安全要求》强标征求意见" }
+confused_with: [parking-cdas]
+related: [parking-cdas, ads, mrc, fallback-user, odc]

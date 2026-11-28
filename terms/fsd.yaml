@@ -4,6 +4,7 @@ aliases:
   zh: [完全自动驾驶能力, 特斯拉FSD]
   en: [Full Self-Driving, Full Self-Driving (Supervised)]
 category: nav-assist
+domain: 市场
 
 std_definition:
   text: ""

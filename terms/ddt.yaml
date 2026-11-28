@@ -4,25 +4,33 @@ aliases:
   zh: [动态驾驶任务]
   en: [Dynamic Driving Task]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    在道路交通中操作车辆所需的全部实时操作与战术功能，包括
-    横向控制、纵向控制、目标与事件检测响应（OEDR），
-    不包括行程规划等战略功能。
-  sources:
-    - { std: "SAE J3016:2021", clause: "3.7" }
+  - std: "SAE J3016:2021"
+    clause: "3.7"
+    text: >-
+      在道路交通中操作车辆所需的全部实时操作与战术功能，包括
+      横向控制、纵向控制、目标与事件检测响应（OEDR），
+      不包括行程规划等战略功能。
+  - std: "GB 44721-2026"
+    clause: "3.2"
+    text: >-
+      动态驾驶任务：车辆驾驶所需的感知、决策及执行控制等行为；
+      一般包括对车辆运动、照明及信号装置等的控制。
+    note: 强制性国标措辞，与 SAE 定义表述不同、内涵一致
 
 industry_usage: >-
   "谁执行 DDT"是驾驶自动化分级的判据：L2 级中驾驶员仍负责
-  OEDR 并全程监管；L3 级起系统在 ODD 内承担全部 DDT。
-  GB/T 40429-2021 采用同源定义。
+  OEDR 并全程监管（GB 47955 体系）；L3 级起系统在设计运行条件下
+  承担全部 DDT（GB 44721 体系）。GB/T 40429-2021 采用同源定义。
 oem_mappings: []
 regulation:
   in_regulation: true
-  note: GB/T 40429-2021 采用同源定义。
+  note: 已进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标。
 evolution:
   - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
   - { date: "2021-08", event: "GB/T 40429-2021 采用同源定义" }
+  - { date: "2026", event: "进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标" }
 confused_with: [odd]
 related: [l-levels, odd, tor]

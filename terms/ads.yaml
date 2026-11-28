@@ -4,15 +4,19 @@ aliases:
   zh: [自动驾驶系统]
   en: [Automated Driving System]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    自动驾驶系统（Automated Driving System）：能够持续执行全部
-    动态驾驶任务（DDT）的软硬件集合。该术语专指 L3/L4/L5 级系统，
-    不适用于 L1/L2 驾驶辅助系统。
-  sources:
-    - { std: "SAE J3016:2021", clause: "3.2" }
-    - { std: "ISO 34501", clause: "3.1" }
+  - std: "SAE J3016:2021"
+    clause: "3.2"
+    text: >-
+      自动驾驶系统（Automated Driving System）：能够持续执行全部
+      动态驾驶任务（DDT）的软硬件集合。该术语专指 L3/L4/L5 级系统，
+      不适用于 L1/L2 驾驶辅助系统。
+  - std: "GB 44721-2026"
+    clause: "3.1"
+    text: "自动驾驶系统（ADS）：具备持续执行全部动态驾驶任务能力的车辆硬件和软件共同组成的系统。"
+    note: 强制性国标口径，ADS 由此进入中国强标体系
 
 industry_usage: >-
   该标准缩写与华为智驾商品名"乾崑 ADS"（Advanced Driving System）
@@ -23,9 +27,10 @@ oem_mappings:
   - { brand: 华为, name: "乾崑 ADS", note: "商品名，非标准术语含义，见 ads-huawei" }
 regulation:
   in_regulation: true
-  note: 标准术语，被多项 ISO 及国标文件引用。
+  note: GB 44721-2026《智能网联汽车 自动驾驶系统安全要求》以该词命名，已发布、待实施。
 evolution:
   - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
   - { date: "2022", event: "ISO 34501:2022 发布，术语进入场景测试标准体系" }
+  - { date: "2026", event: "GB 44721-2026 发布，ADS 进入中国强制性国标" }
 confused_with: [ads-huawei]
-related: [l-levels, ddt, ads-huawei]
+related: [l-levels, ddt, ads-huawei, fallback-user, mrm]

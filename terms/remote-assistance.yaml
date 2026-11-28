@@ -1,0 +1,31 @@
+id: remote-assistance
+term: 远程协助
+aliases:
+  zh: [远程协助驾驶]
+  en: [Remote Assistance]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 44721-2026"
+    clause: "3.44"
+    text: >-
+      对 4 级功能：ADS 激活且遇难以处置情况时，接收远程发送的
+      协助信息（如行驶轨迹引导、停车）以继续完成行程；
+      策略性功能（如目的地选择）不属于远程协助。
+
+industry_usage: >-
+  Robotaxi 运营中的远程支持岗位对应该概念。《自动驾驶汽车运输
+  安全服务指南（试行）》（2023-12）要求完全自动驾驶汽车在
+  指定区域运营时可使用远程安全员，远程安全员人车比不得低于
+  1:3。远程协助不等同于远程驾驶（遥控驾驶），后者指由远程
+  人员直接执行动态驾驶任务。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 44721-2026 已发布、待实施；运营侧要求见《自动驾驶汽车运输安全服务指南（试行）》。
+evolution:
+  - { date: "2023-12", event: "《自动驾驶汽车运输安全服务指南（试行）》确立远程安全员制度" }
+  - { date: "2026", event: "GB 44721-2026 发布，远程协助进入强制性国标" }
+confused_with: [tor]
+related: [ads, fallback-user, tor]

@@ -1,0 +1,29 @@
+id: safety-case
+term: 安全档案
+aliases:
+  zh: [安全案例]
+  en: [Safety Case]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 44721-2026"
+    clause: "3.30"
+    text: >-
+      以充分、有说服力且容易理解的方式，证明 ADS 符合相关技术要求
+      且不会对用户及其他道路使用者构成不合理风险的结构化文档。
+      由声明（可验证的陈述）、论证（声明与证据之间的逻辑关联）、
+      证据（实车试验、仿真试验、带支持数据的分析等）组成。
+
+industry_usage: >-
+  L3/L4 准入与型式认证中的核心交付物，源于核电与航空领域的
+  安全工程方法。与 ISO 21448（SOTIF）的验证活动配套：
+  SOTIF 提供分析框架，安全档案提供举证结构。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 44721-2026 已发布、待实施。
+evolution:
+  - { date: "2026", event: "GB 44721-2026 发布，安全档案成为 L3/L4 合规文件要求" }
+confused_with: []
+related: [sotif, ads, odc]

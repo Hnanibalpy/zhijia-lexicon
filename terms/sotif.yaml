@@ -4,27 +4,35 @@ aliases:
   zh: [预期功能安全]
   en: [Safety of the Intended Functionality]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    预期功能安全：针对"系统无故障但因功能局限或可预见的误用
-    导致危害"的安全范畴。与 ISO 26262（针对系统故障）互补，
-    覆盖例如感知漏检异形障碍物、对特殊交通手势不响应等
-    非故障性安全风险。
-  sources:
-    - { std: "ISO 21448:2022", clause: "全文" }
+  - std: "ISO 21448:2022"
+    clause: "全文"
+    text: >-
+      预期功能安全：针对"系统无故障但因功能局限或可预见的误用
+      导致危害"的安全范畴。与 ISO 26262（针对系统故障）互补，
+      覆盖例如感知漏检异形障碍物、对特殊交通手势不响应等
+      非故障性安全风险。
+  - std: "GB 47955-2026"
+    clause: "3.37（安全概念）"
+    text: >-
+      强标要求系统设计时定义"安全概念"：保障系统在故障、非故障
+      条件下均安全运行、不对乘员和其他交通参与者造成不合理风险的
+      安全措施，含功能安全与预期功能安全相关概念。
 
 industry_usage: >-
   辅助驾驶安全事故的分析中常引用该框架区分两类成因：
   系统故障（ISO 26262 范畴）与功能局限/用户误用（SOTIF 范畴）。
-  强制性国标《智能网联汽车 组合驾驶辅助系统安全要求》报批稿
-  对预期功能安全提出了验证要求。
+  GB 47955-2026 与 GB 44721-2026 均在安全概念中纳入
+  预期功能安全要求。
 oem_mappings: []
 regulation:
   in_regulation: true
-  note: 强标报批稿对预期功能安全提出验证要求。
+  note: GB 47955-2026 / GB 44721-2026 的安全概念条款均涵盖预期功能安全。
 evolution:
   - { date: "2019", event: "ISO 21448:2019 首版发布，确立该术语" }
   - { date: "2022", event: "ISO 21448:2022 第二版发布" }
+  - { date: "2026", event: "预期功能安全要求进入 GB 47955-2026 / GB 44721-2026" }
 confused_with: []
-related: [l-levels, odd]
+related: [l-levels, odd, safety-case]

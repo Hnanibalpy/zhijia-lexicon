@@ -4,26 +4,39 @@ aliases:
   zh: [设计运行域, 设计运行范围, 运行设计域]
   en: [Operational Design Domain]
 category: core-concept
+domain: 标准
 
 std_definition:
-  text: >-
-    驾驶自动化系统被设计为可安全运行的运行条件集合，包括但不限于
-    道路类型、地理区域、速度区间、天气光照、交通参与者类型等。
-  sources:
-    - { std: "SAE J3016:2021", clause: "3.19" }
-    - { std: "ISO 34503:2023《ODD 分类》", clause: "全文" }
+  - std: "SAE J3016:2021"
+    clause: "3.19"
+    text: >-
+      驾驶自动化系统被设计为可安全运行的运行条件集合，包括但不限于
+      道路类型、地理区域、速度区间、天气光照、交通参与者类型等。
+  - std: "GB 47955-2026"
+    clause: "3.15"
+    text: >-
+      设计运行范围：系统设计时确定的适用于其功能运行的外部环境条件
+      （道路、交通、天气、光照等）。源自 GB/T 40429-2021 2.11。
+    note: 强制性国标口径
+  - std: "GB 44721-2026"
+    clause: "3.10"
+    text: "设计运行范围：同 GB 47955-2026 3.15，为 L3/L4 系统采用的同一定义。"
 
 industry_usage: >-
   车企官方资料中极少完整披露功能的 ODD 边界（如无标线道路退出、
   恶劣天气降级、施工路段接管等限制），相关信息通常散见于
-  车主手册的功能限制章节。L3 准入试点要求申报 ODD 并在超出时
-  执行最小风险策略。
+  车主手册的功能限制章节。GB 47955-2026 引入"A 类道路环境"
+  （高速公路及快速路）与"B 类道路环境"（其他道路）作为
+  系统分类与试验的道路环境划分，与市场词"高速 NOA / 城区 NOA"
+  的场景划分大致对应。GB/T 40429-2021 另有上位概念 ODC
+  （设计运行条件，见 odc）。
 oem_mappings: []
 regulation:
   in_regulation: true
-  note: L3/L4 准入试点要求申报 ODD。
+  note: 已进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标；L3/L4 准入试点要求申报 ODD。
 evolution:
   - { date: "2014-01", event: "SAE J3016 首版引入该术语" }
   - { date: "2023", event: "ISO 34503:2023 发布，专门规范 ODD 分类" }
-confused_with: [ddt]
-related: [l-levels, ddt, mrc]
+  - { date: "2026", event: "进入 GB 47955-2026 与 GB 44721-2026 两项强制性国标" }
+confused_with: [ddt, odc]
+related: [l-levels, ddt, mrc, odc]

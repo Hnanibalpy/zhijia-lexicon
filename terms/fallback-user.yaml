@@ -1,0 +1,31 @@
+id: fallback-user
+term: 后援用户
+aliases:
+  zh: [接管员]
+  en: [Fallback User, Fallback-ready User]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "GB 44721-2026"
+    clause: "3.15"
+    text: >-
+      在自动驾驶功能激活状态下，被指定执行接管的车内用户。
+      配套定义：3 级自动驾驶功能"有 ODD 限制且需要后援用户"（3.4）；
+      4 级自动驾驶功能"有 ODD 限制且不需要后援用户"（3.5）；
+      接管能力监测（3.39）——对后援用户是否具备响应介入请求
+      并获得车辆驾驶权的能力进行监测。
+
+industry_usage: >-
+  GB 44721-2026 用"是否需要后援用户"作为 L3 与 L4 的分水岭表述，
+  该词是 L3 责任链的核心：系统激活期间驾驶任务由 ADS 执行，
+  但介入请求发出后，驾驶责任回到后援用户。
+  对应 SAE J3016 中的 fallback-ready user。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 44721-2026 已发布、待实施。
+evolution:
+  - { date: "2026", event: "GB 44721-2026 发布，确立 L3/L4 的后援用户分水岭" }
+confused_with: []
+related: [tor, ads, mrc, mrm, l-levels]
