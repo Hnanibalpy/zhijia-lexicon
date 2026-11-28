@@ -1,28 +1,24 @@
 id: l29
 term: L2.9
-aliases: [L2.5, L2.9级, L2.999, L2+]
+aliases:
+  zh: [L2.9级]
+  en: [L2.5, L2.999, L2+, L2++]
 category: regulation
-status: contested
-last_reviewed: 2026-11-25
 
 std_definition:
-  text: ""  # 无任何标准定义，GB/T 40429 与 SAE J3016 均不存在小数点分级
+  text: ""  # GB/T 40429-2021 与 SAE J3016 均只定义整数等级，无该词定义
   sources: []
 
 industry_usage: >-
-  车企自创的营销造级：暗示功能"超过 L2、逼近 L3"，用以规避
-  L3 的法规责任同时收割 L3 的传播价值。常见变体 L2.5 / L2.9 /
-  L2.999 / L2++。分级只有整数档，能力再强的 L2 仍是 L2——
-  驾驶员全程担责这一点不因小数点改变分毫。
-marketing_note: >-
-  本库"祛魅"标杆案例。看到小数点分级=看到营销话术，
-  应追问的是 ODD 边界（能过什么路口、什么天气退出），
-  而不是接受一个虚构的等级刻度。
-  2025 年宣传规范后此类表述在官方物料中收敛，转向
-  "城区领航""全场景"等功能描述词。
+  部分车企在宣传资料中使用的分级表述，常见变体包括
+  L2.5 / L2.9 / L2.999 / L2+ / L2++。
+  GB/T 40429-2021 与 SAE J3016 中均只定义整数等级，
+  不存在小数点分级。按分级标准，L2 级系统中驾驶员
+  始终承担全部驾驶责任。2025 年宣传规范后，
+  此类表述在车企官方物料中减少。
 oem_mappings: []
 regulation:
   in_regulation: false
-  note: 监管不承认任何小数点分级；宣传规范口径下属高危表述。
+  note: 未出现在任何标准与法规文本中。
 confused_with: [l-levels]
 related: [l-levels, odd, autonomous-driving-term]

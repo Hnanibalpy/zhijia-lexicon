@@ -1,32 +1,31 @@
 id: noa
 term: NOA
-aliases: [导航辅助驾驶, 领航辅助驾驶, 领航辅助]
+aliases:
+  zh: [导航辅助驾驶, 领航辅助驾驶, 领航辅助]
+  en: [Navigate on Autopilot]
 category: nav-assist
-status: verified
-last_reviewed: 2026-11-25
 
 std_definition:
-  text: ""  # 无任何标准定义该词，属行业惯用词
+  text: ""  # 无标准定义，属行业惯用词
   sources: []
 
 industry_usage: >-
-  Navigate on Autopilot 的缩写，特斯拉最早使用。指车辆按导航路线从 A 点到 B 点的
-  领航辅助功能：自动跟车、变道超车、上下匝道、过路口。按场景分高速 NOA 与城区 NOA。
-  本质均为 GB/T 40429-2021 定义的 L2 级组合驾驶辅助，驾驶员全程担责。
-marketing_note: >-
-  各家换皮名极多（NGP/NCA/NOP/NZP…），核心逻辑一致；"NOA"因特斯拉而起，
-  后被行业泛化为品类词，如同"邦迪"之于创可贴。
+  指车辆按导航路线从起点到终点的领航辅助功能：自动跟车、变道超车、
+  上下匝道、通过路口。按适用场景分为高速 NOA 与城区 NOA。
+  该词由特斯拉最早使用，后被行业泛用为品类词。按 GB/T 40429-2021，
+  目前量产车上的 NOA 类功能均属 L2 级组合驾驶辅助，驾驶员承担
+  全部驾驶责任。不同车企对该功能使用各自的商品名（见 oem_mappings）。
 oem_mappings:
-  - { brand: 特斯拉, name: NOA, note: "Navigate on Autopilot，品类词源头" }
-  - { brand: 小鹏, name: NGP / XNGP, note: "Navigation Guided Pilot，全场景版 XNGP" }
-  - { brand: 华为鸿蒙智行, name: NCA, note: "智驾领航辅助，属乾崑 ADS 功能" }
+  - { brand: 特斯拉, name: NOA, note: "Navigate on Autopilot" }
+  - { brand: 小鹏, name: NGP / XNGP, note: "Navigation Guided Pilot，全场景版为 XNGP" }
+  - { brand: 华为鸿蒙智行, name: NCA, note: "智驾领航辅助，乾崑 ADS 系统功能" }
   - { brand: 蔚来, name: NOP / NOP+, note: "Navigate on Pilot" }
-  - { brand: 理想, name: NOA, note: "AD Max / AD Pro 平台功能名沿用 NOA" }
-  - { brand: 极氪, name: NZP, note: "高速/城市自主领航，浩瀚智驾体系" }
+  - { brand: 理想, name: NOA, note: "AD Max / AD Pro 平台的功能名称" }
+  - { brand: 极氪, name: NZP, note: "浩瀚智驾体系" }
 regulation:
   in_regulation: false
   note: >-
-    监管口径中无"NOA"。市监总局与工信部 2025 年宣传规范要求统一使用"组合驾驶辅助"，
-    不得暗示自动驾驶能力。
+    该词未出现在法规与标准文本中。2025 年市监总局、工信部宣传规范
+    （征求意见稿）要求使用"组合驾驶辅助"等规范术语。
 confused_with: [ads-huawei, fsd]
 related: [l-levels, odd, combined-driving-assist]

@@ -1,22 +1,22 @@
 id: nop
 term: NOP
-aliases: [NOP+, 蔚来领航辅助]
+aliases:
+  zh: [蔚来领航辅助]
+  en: [Navigate on Pilot, NOP+, NAD, NIO Autonomous Driving]
 category: nav-assist
-status: verified
-last_reviewed: 2026-11-25
 
 std_definition:
   text: ""
   sources: []
 
 industry_usage: >-
-  蔚来对领航辅助的商品名（Navigate on Pilot），增强版 NOP+。
-  蔚来高阶智驾体系称 NAD（NIO Autonomous Driving），NOP+ 为其现阶段
-  开放的功能子集。能力对标品类词 NOA。
+  蔚来对领航辅助功能的商品名，增强版为 NOP+。蔚来高阶智驾体系
+  称为 NAD（NIO Autonomous Driving），NOP+ 为其现阶段开放的
+  功能子集。功能上对应品类词 NOA。
 oem_mappings:
-  - { brand: 蔚来, name: NOP / NOP+, note: "NAD 体系下当前开放功能" }
+  - { brand: 蔚来, name: NOP / NOP+, note: "NAD 体系下当前开放的功能" }
 regulation:
   in_regulation: false
-  note: 商品名；"NAD"含 Autonomous Driving 字样，宣传中需回避自动驾驶暗示。
+  note: 商品名，未出现在法规文本中。
 confused_with: [noa]
 related: [noa, l-levels, autonomous-driving-term]

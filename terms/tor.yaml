@@ -1,23 +1,23 @@
 id: tor
 term: 接管请求
-aliases: [TOR, Takeover Request, 接管]
+aliases:
+  zh: [接管]
+  en: [TOR, Takeover Request, Transition Demand]
 category: core-concept
-status: verified
-last_reviewed: 2026-11-25
 
 std_definition:
   text: >-
-    接管请求（Takeover Request）：L3 系统在即将超出 ODD 或检测到
-    相关失效时，向驾驶员发出的恢复人工驾驶的请求。驾驶员须在
-    系统给予的提前量内接管，否则系统执行最小风险策略。
+    L3 系统在即将超出 ODD 或检测到相关失效时，向驾驶员发出的
+    恢复人工驾驶的请求。驾驶员须在系统给予的提前量内接管，
+    否则系统执行最小风险策略。
   sources:
     - { std: "SAE J3016:2021", clause: "3.26 (transition demand)" }
 
 industry_usage: >-
-  日常语境"接管"被泛用到 L2：L2 中驾驶员本就全程负责，
-  不存在"请求"概念，接管提示只是系统退出的告警。
-  混用 L2 告警与 L3 TOR 是消费者高估系统能力的常见根源。
-  事故争议焦点常落在"接管提前量是否足够"。
+  日常语境中"接管"一词也被泛用于 L2 场景。按标准定义，
+  L2 中驾驶员本就全程负责，系统的接管提示属于功能退出告警，
+  与 L3 的接管请求性质不同。L3 准入试点对接管提前量与
+  人机交互有明确要求。
 oem_mappings: []
 regulation:
   in_regulation: true

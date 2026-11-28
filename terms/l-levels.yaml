@@ -1,9 +1,9 @@
 id: l-levels
 term: 驾驶自动化分级
-aliases: [L0-L5, 自动驾驶分级, SAE分级]
+aliases:
+  zh: [自动驾驶分级]
+  en: [L0-L5, SAE Levels, Driving Automation Levels]
 category: core-concept
-status: verified
-last_reviewed: 2026-11-25
 
 std_definition:
   text: >-
@@ -17,17 +17,17 @@ std_definition:
     - { std: "SAE J3016:2021", clause: "Taxonomy" }
 
 industry_usage: >-
-  媒体与车企常把"L2 级辅助驾驶"简称为"智驾"，把 L2 满配功能
-  暗示为"接近 L3"。2023 年工信部等四部委启动 L3/L4 准入与上路
-  通行试点后，"L3 落地"成为营销热词，但试点≠量产准入开放。
-marketing_note: >-
-  L2.5 / L2.9 / L2.999 等"小数点分级"无任何标准依据，
-  见词条 l29。
+  国内媒体与车企通常把搭载 L2 级功能的车型表述为具备"智驾"能力。
+  2023 年 11 月，工信部等四部委发布《关于开展智能网联汽车准入和
+  上路通行试点工作的通知》，遴选具备量产条件的 L3、L4 级车辆
+  开展准入试点。试点不等同于量产准入全面开放。
+  GB/T 40429-2021 与 SAE J3016 中均只定义整数等级，
+  不存在小数点分级（见词条 l29）。
 oem_mappings: []
 regulation:
   in_regulation: true
   note: >-
-    GB/T 40429-2021 为国家推荐性标准；强标《智能网联汽车
+    GB/T 40429-2021 为国家推荐性标准；强制性国标《智能网联汽车
     组合驾驶辅助系统安全要求》报批稿已公示（建议 2027-01-01 实施）。
 confused_with: [l29]
 related: [odd, ddt, mrc, tor, l29, combined-driving-assist]
