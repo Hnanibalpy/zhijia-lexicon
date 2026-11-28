@@ -1,0 +1,28 @@
+id: avp
+term: AVP
+aliases:
+  zh: [代客泊车, 记忆泊车, 遥控泊车]
+  en: [Automated Valet Parking, AVP, HPA, RPA]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  泊车场景的一组市场词，按人机位置与自动化程度常混用：
+  遥控泊车（RPA）——驾驶员在车外近距离用终端控制；
+  记忆泊车（HPA/HAVP）——车辆按记忆路线自动行驶至车位，
+  驾驶员可不乘坐；代客泊车（AVP）——狭义上指 L4 级
+  完全无人泊车。在强制性国标语境下：人在车外近距离操作的
+  对应"近距泊车组合驾驶辅助系统"（L2，见 parking-cdas，
+  约束参数为最大设计操作距离）；L3/L4 泊车见 aps。
+  欧洲法规侧的对应约束见 UN R79（距离 ≤6m、需持续确认、
+  松手即停、车速受限）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 市场词；强标对应物为 WD 2025005898（L2 泊车）与 WD 2025009048（L3/L4 泊车），均征求意见中。
+evolution:
+  - { date: "2026", event: "两份泊车强标征求意见，泊车场景获得 L2/L3-L4 分野的规范框架" }
+confused_with: [apa, aps]
+related: [parking-cdas, aps, apa, un-r79]

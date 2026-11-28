@@ -1,0 +1,26 @@
+id: urban-noa
+term: 城区 NOA
+aliases:
+  zh: [城市NOA, 城市领航, 高速NOA]
+  en: [Urban NOA, City NOA, Highway NOA]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  NOA 功能按适用场景的市场划分：高速 NOA 适用于高速公路及
+  快速路，城区 NOA 适用于城市道路（路口通行、无保护左转、
+  避让非机动车等复杂场景），技术难度与用户价值均更高。
+  GB 47955-2026 的对应划分：A 类道路环境（高速公路及快速路）
+  与 B 类道路环境（其他道路）。2022 年 9 月小鹏城市 NGP
+  在广州试点，为城区领航功能的首个量产落地。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 市场场景词；强标对应物为 A/B 类道路环境划分（GB 47955-2026）。
+evolution:
+  - { date: "2022-09", event: "小鹏城市 NGP 在广州试点，城区领航首个量产落地" }
+  - { date: "2026", event: "GB 47955-2026 以 A/B 类道路环境划分确立规范场景口径" }
+confused_with: [hwa]
+related: [noa, nav-pilot-cdas, odd]

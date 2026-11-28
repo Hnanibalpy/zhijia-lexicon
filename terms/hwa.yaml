@@ -1,0 +1,24 @@
+id: hwa
+term: HWA
+aliases:
+  zh: [高速公路辅助, 高速领航]
+  en: [Highway Assist, HWA, HWP, Highway Pilot]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  高速公路场景辅助驾驶的行业惯用词。HWA（Highway Assist）
+  一般指车道居中+自适应巡航+驾驶员触发换道的组合；
+  HWP（Highway Pilot）指能力更完整的高速领航，含自动变道、
+  上下匝道。两者边界各厂家使用不一致。对应强制性国标分类，
+  大致落入基础多车道类与领航类组合驾驶辅助系统
+  （GB 47955-2026，A 类道路环境）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 行业惯用词；强标对应分类见 nav-pilot-cdas 与 combined-driving-assist。
+evolution: []
+confused_with: [noa]
+related: [noa, nav-pilot-cdas, tjp, acc, lcc]

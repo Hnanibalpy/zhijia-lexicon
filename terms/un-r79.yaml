@@ -1,0 +1,29 @@
+id: un-r79
+term: UN R79
+aliases:
+  zh: [转向装置法规, R79]
+  en: [UN Regulation No. 79, Steering Equipment Regulation]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "UN Regulation No. 79（联合国欧洲经济委员会转向装置法规）"
+    clause: "ACSF / RCP 相关条款"
+    text: >-
+      规范车辆转向系统（含自动指令转向功能 ACSF）要求的联合国
+      法规。与智驾直接相关的遥控泊车（RCP, Remote Control
+      Parking）条款约束：操作者距车距离不超过 6 m；
+      操作需持续确认（松手即停）；泊车过程车速受限（≤2 km/h）。
+
+industry_usage: >-
+  中国车企出海欧洲时，离车泊车（人在车外的遥控/记忆泊车）
+  功能的合规边界由该法规决定：产品方案中的操作距离、
+  确认机制与车速上限均须按其设计。中国强标侧的对应约束为
+  "最大设计操作距离"（见 parking-cdas）。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 联合国法规，欧盟型式认证采用。
+evolution: []
+confused_with: []
+related: [parking-cdas, avp, un-r157]

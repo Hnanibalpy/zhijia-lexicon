@@ -1,0 +1,33 @@
+id: l3-pilot
+term: L3/L4 准入试点
+aliases:
+  zh: [智能网联汽车准入和上路通行试点, L3试点]
+  en: [L3/L4 Access Pilot]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "《关于开展智能网联汽车准入和上路通行试点工作的通知》（工信部联通装〔2023〕217 号）"
+    clause: "全文"
+    text: >-
+      2023 年 11 月工信部、公安部、住建部、交通部四部委联合发布，
+      在道路测试与示范应用基础上，遴选具备量产条件的 L3、L4 级
+      自动驾驶汽车开展准入和上路通行试点。
+
+industry_usage: >-
+  2024 年 6 月公布首批进入试点的 9 个联合体（含长安、比亚迪、
+  广汽、上汽、北汽、一汽、蔚来等车企与使用主体组合）。
+  关键边界：试点是"准入和上路通行试点"，不等同于 L3 量产
+  准入全面开放；车辆适用范围、场景与区域受试点方案限定。
+  GB 44721-2026 发布后，试点与强制性国标的衔接成为
+  L3 量产化的制度路径。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 四部委通知原文；首批 9 个联合体 2024 年 6 月公布。
+evolution:
+  - { date: "2023-11", event: "四部委发布准入和上路通行试点通知" }
+  - { date: "2024-06", event: "首批 9 个联合体公布" }
+  - { date: "2026", event: "GB 44721-2026 发布，L3/L4 强标就位" }
+confused_with: [l-levels]
+related: [l-levels, ads, tor, fallback-user, safety-case]

@@ -1,0 +1,24 @@
+id: apa
+term: APA
+aliases:
+  zh: [自动泊车, 自动泊车辅助]
+  en: [Auto Parking Assist, APA]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  市场上对 L2 级泊车辅助功能的通用称呼：系统控制转向
+  （或横纵向），驾驶员在车内监控并完成泊车。
+  在强制性国标语境下对应"泊车组合驾驶辅助系统"的基础类
+  与增强类（见 parking-cdas）；更高级的离车泊车见
+  avp（记忆泊车/遥控泊车）与 aps（L3/L4 自动泊车系统）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 行业惯用词；强标对应物为泊车组合驾驶辅助系统（WD 2025005898，征求意见中）。
+evolution:
+  - { date: "2026", event: "《泊车组合驾驶辅助系统安全要求》强标征求意见，L2 泊车功能获得规范分类" }
+confused_with: [avp, aps]
+related: [parking-cdas, avp, aps]

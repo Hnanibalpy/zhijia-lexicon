@@ -1,0 +1,31 @@
+id: super-cruise
+term: Super Cruise
+aliases:
+  zh: [超级巡航]
+  en: [Super Cruise, BlueCruise]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  通用汽车的高速公路辅助驾驶商品名（凯迪拉克首发），
+  福特的对应产品名为 BlueCruise。此类产品的特征为
+  "Hands-free"：在已测绘高精地图覆盖的限定道路上允许
+  驾驶员双手离开方向盘，系统以红外摄像头持续监测驾驶员
+  视线注意力，注意力偏离时逐级告警直至退出。
+  按 SAE J3016 均属 L2 级——允许脱手不等于系统担责，
+  OEDR 责任仍在驾驶员。与中国 GB 47955-2026 默认要求
+  （手部+视线双脱离监测）存在设计取向差异，
+  见 driver-disengagement。
+oem_mappings:
+  - { brand: 通用（凯迪拉克）, name: Super Cruise, note: "2017 年首发" }
+  - { brand: 福特, name: BlueCruise, note: "2021 年推出，机制同源" }
+regulation:
+  in_regulation: false
+  note: 商品名；中国市场未引入 Hands-free 类产品。
+evolution:
+  - { date: "2017", event: "Super Cruise 随凯迪拉克 CT6 量产首发" }
+  - { date: "2021", event: "福特推出 BlueCruise" }
+confused_with: [noa]
+related: [dms, driver-disengagement, hd-map, l-levels]

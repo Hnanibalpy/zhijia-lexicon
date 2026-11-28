@@ -1,0 +1,25 @@
+id: ap
+term: AP
+aliases:
+  zh: [自动辅助驾驶, 增强自动辅助驾驶]
+  en: [Autopilot, EAP, Enhanced Autopilot]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  特斯拉辅助驾驶产品的两个基础档位：AP（Autopilot，基础版，
+  含自适应巡航与车道保持）与 EAP（Enhanced Autopilot，增强版，
+  增加自动变道、自动泊车、智能召唤等功能）。按 SAE J3016
+  均属 L2 级。更高档产品为 FSD（见 fsd）。
+oem_mappings:
+  - { brand: 特斯拉, name: "AP / EAP", note: "基础版随车标配，EAP 付费选装" }
+regulation:
+  in_regulation: false
+  note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2015-10", event: "Autopilot 随 7.0 软件版本推送" }
+  - { date: "2019", event: "产品线拆分出 EAP 增强版档位" }
+confused_with: [fsd]
+related: [fsd, l-levels, acc, lcc]

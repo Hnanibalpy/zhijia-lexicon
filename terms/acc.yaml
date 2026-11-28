@@ -1,0 +1,23 @@
+id: acc
+term: ACC
+aliases:
+  zh: [自适应巡航, 自适应巡航控制]
+  en: [Adaptive Cruise Control, ACC]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  自适应巡航控制：在定速巡航基础上，根据前车速度自动调节
+  车速保持跟车距离。按 GB/T 40429-2021 属 L1 级
+  （仅纵向控制）。全速域版本（FSRA / ACC S&G）支持
+  跟停起步。ACC 与 LCC（车道居中）组合即构成 L2 级
+  组合驾驶辅助的基本形态（GB 47955-2026 基础单车道类）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 行业惯用词，未出现在强制性标准命名中。
+evolution: []
+confused_with: [lcc]
+related: [lcc, l-levels, combined-driving-assist, hwa]

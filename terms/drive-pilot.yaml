@@ -1,0 +1,27 @@
+id: drive-pilot
+term: DRIVE PILOT
+aliases:
+  zh: [奔驰驾驶领航]
+  en: [Mercedes-Benz DRIVE PILOT]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  奔驰 L3 级自动驾驶系统的商品名。2021 年 12 月获德国联邦
+  机动车运输管理局（KBA）型式认证，成为全球首个按 UN R157
+  获批量产的 L3 系统：适用场景为高速公路拥堵路段，
+  激活时系统承担全部 DDT，车速上限初期 60 km/h（后提升），
+  超出条件时发出接管请求。2023 年起在美国内华达州、
+  加利福尼亚州获批。中国市场尚未开放。
+oem_mappings:
+  - { brand: 奔驰, name: DRIVE PILOT, note: "全球首个 UN R157 认证量产 L3" }
+regulation:
+  in_regulation: false
+  note: 商品名；其合规依据为 UN R157（见 un-r157 相关条目与词条 tor、mrm）。
+evolution:
+  - { date: "2021-12", event: "获德国 KBA 批准，全球首个量产 L3" }
+  - { date: "2023", event: "在美国内华达州、加州获批" }
+confused_with: [noa]
+related: [l-levels, tor, mrm, fallback-user, tjp]

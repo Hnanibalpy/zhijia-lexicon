@@ -1,0 +1,27 @@
+id: functional-av
+term: 功能型无人车
+aliases:
+  zh: [无人配送车, 低速无人车]
+  en: [Functional Autonomous Vehicle, Low-speed Unmanned Vehicle]
+category: regulation
+domain: 标准
+
+std_definition: []
+
+industry_usage: >-
+  指在特定场景执行运输、配送、环卫、巡逻等功能的无驾驶舱
+  低速自动驾驶车辆，与载人乘用车（Robotaxi 等）分属不同
+  管理线。行业标准化组织已发布《功能型无人车标准体系》
+  并迭代至 V2.0，覆盖整车、云控平台、数据接口等；
+  北京、深圳等城市以地方性条例/管理办法规范其路权与运营
+  （如北京给予无人配送车路权编码管理）。
+  市场规模较大的应用为无人配送（快递、商超）与无人环卫。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 以地方性条例与团体标准为主要管理依据；全国统一强制性标准尚在建设中。
+evolution:
+  - { date: "2021-05", event: "北京首次给予无人配送车公开道路路权" }
+  - { date: "2025", event: "《功能型无人车标准体系 V2.0》发布" }
+confused_with: []
+related: [icv, geofencing]

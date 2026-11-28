@@ -48,9 +48,10 @@ related: [odd, ddt]          # 相关词条 id（同上）
 
 ## category 枚举
 
-- `nav-assist` 领航辅助及车企智驾商品名
+- `nav-assist` 领航辅助及车企智驾商品名、功能词
 - `core-concept` 核心概念（分级、ODD、DDT 等）
-- `regulation` 法规/宣传规范相关
+- `regulation` 法规/标准/政策相关
+- `algorithm` 技术路线与算法词（端到端、世界模型等）
 
 ## 收录标准
 

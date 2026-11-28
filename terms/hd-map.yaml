@@ -1,0 +1,28 @@
+id: hd-map
+term: 高精地图
+aliases:
+  zh: [高精度地图, 无图智驾, 轻地图]
+  en: [HD Map, High-definition Map, Mapless]
+category: algorithm
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  精度达厘米级、包含车道几何与交通设施等要素的电子地图，
+  用于辅助定位、感知与规划。行业的路线分歧：
+  "有图"路线依赖高精地图先验；"无图/轻地图"路线以实时感知
+  为主，降低对地图采集与更新的依赖。多数宣称"无图"的方案
+  实为"不依赖高精地图"，仍使用导航地图。
+  合规背景：高精地图采集制作涉及导航电子地图甲级测绘资质，
+  受《测绘法》及自然资源部 2022 年测绘地理信息安全
+  相关通知约束。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 测绘资质与地理信息安全受《测绘法》及自然资源部相关规定约束。
+evolution:
+  - { date: "2022-08", event: "自然资源部发文规范智能网联汽车测绘地理信息安全" }
+  - { date: "2023", event: "国内主要车企陆续宣布转向重感知、轻地图路线" }
+confused_with: []
+related: [e2e, super-cruise, odd]

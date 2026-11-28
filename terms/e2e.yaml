@@ -1,0 +1,27 @@
+id: e2e
+term: 端到端
+aliases:
+  zh: [端到端智驾]
+  en: [End-to-End, E2E]
+category: algorithm
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  指用一个（或联合训练的）神经网络直接从传感器原始输入
+  输出驾驶决策或控制指令的技术路线，取代传统的
+  "感知-预测-规划-控制"分模块架构。行业使用中边界漂移明显：
+  "两段式端到端"保留感知与规控两个网络但联合训练；
+  "一段式端到端"为单一网络直接输出轨迹。
+  各厂商宣传资料中的"端到端"需核实具体架构含义。
+  特斯拉 2023 年底推送的 FSD V12 为这一路线的标志性落地。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 技术路线词，无标准定义。
+evolution:
+  - { date: "2023-11", event: "特斯拉 FSD V12 推送，端到端路线进入量产视野" }
+  - { date: "2024", event: "国内主要智驾厂商陆续宣布转向端到端架构" }
+confused_with: [world-model]
+related: [world-model, data-loop]

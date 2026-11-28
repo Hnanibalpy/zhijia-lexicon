@@ -1,0 +1,32 @@
+id: un-r157
+term: UN R157
+aliases:
+  zh: [ALKS法规, 自动车道保持系统法规]
+  en: [UN Regulation No. 157, ALKS, Automated Lane Keeping Systems]
+category: regulation
+domain: 标准
+
+std_definition:
+  - std: "UN Regulation No. 157（自动车道保持系统 ALKS）"
+    clause: "全文"
+    text: >-
+      全球首个 L3 级自动驾驶型式认证法规，2021 年 1 月生效。
+      规范高速公路拥堵低速场景的 L3 系统要求：系统激活期间
+      承担全部 DDT；明确接管请求、最小风险机动（MRM）、
+      数据记录（DSSAD）等要求；初始车速上限 60 km/h，
+      后续修正案逐步扩展。
+
+industry_usage: >-
+  奔驰 DRIVE PILOT 2021 年 12 月按该法规获德国 KBA 批准，
+  成为全球首个量产 L3 系统（见 drive-pilot）。
+  中国 GB 44721-2026 的术语与机制（介入请求、MRM、DSSAD）
+  与该法规同源，是中国 L3 强标与国际法规对齐的参照。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: 联合国法规，2021-01 生效。
+evolution:
+  - { date: "2021-01", event: "UN R157 生效，全球首个 L3 型式认证法规" }
+  - { date: "2021-12", event: "奔驰 DRIVE PILOT 按该法规获批量产" }
+confused_with: []
+related: [drive-pilot, tor, mrm, mrc, un-r79, l-levels]

@@ -1,0 +1,31 @@
+id: aeb
+term: AEB
+aliases:
+  zh: [自动紧急制动]
+  en: [Automatic Emergency Braking, AEB, AEBS]
+category: nav-assist
+domain: 市场
+
+std_definition:
+  - std: "GB 39901-2025《轻型汽车自动紧急制动系统技术要求及试验方法》"
+    clause: "全文"
+    text: >-
+      强制性国标规定的自动紧急制动系统要求：系统实时监测前方
+      碰撞风险，在驾驶员未响应时自动施加制动以避免或减轻碰撞。
+    note: 按分级标准属 L0 级应急辅助——只在紧急时介入，不持续控制车辆
+
+industry_usage: >-
+  主动安全基础功能，按 GB/T 40429-2021 属 L0 级
+  （应急辅助，不持续执行运动控制）。欧盟自 2024 年 7 月起
+  要求新车型强制配备（GSR II）。与 NOA 类功能不是
+  "高低配"关系而是不同性质：AEB 是兜底安全件，
+  领航辅助是持续驾驶辅助件。
+oem_mappings: []
+regulation:
+  in_regulation: true
+  note: GB 39901-2025 强制性国标；欧盟 GSR II 已强制配备。
+evolution:
+  - { date: "2024-07", event: "欧盟 GSR II 要求新车强制配备 AEB" }
+  - { date: "2025", event: "GB 39901-2025 强制性国标发布" }
+confused_with: []
+related: [l-levels, combined-driving-assist]

@@ -1,0 +1,24 @@
+id: data-loop
+term: 数据闭环
+aliases:
+  zh: [影子模式]
+  en: [Data Loop, Data Closed-loop, Shadow Mode]
+category: algorithm
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  数据闭环：量产车回传驾驶数据 → 挖掘长尾场景 → 训练迭代
+  模型 → OTA 下发新版本的持续循环，是智驾能力迭代的核心
+  工程体系。影子模式（Shadow Mode）：新算法在后台运行、
+  只记录不控制车辆，与人类驾驶或其他版本对比以验证能力，
+  特斯拉 2016 年公开该机制。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 工程术语，无标准定义；数据回传受汽车数据安全管理规定约束。
+evolution:
+  - { date: "2016", event: "特斯拉公开影子模式机制" }
+confused_with: []
+related: [e2e, world-model]

@@ -1,0 +1,24 @@
+id: im-ad
+term: IM AD
+aliases:
+  zh: [智己智驾]
+  en: [IM AD, IM Autonomous Driving]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  智己汽车（上汽集团）智驾系统的商品名，技术方案由 Momenta
+  提供，覆盖高速与城区领航功能，搭载于 L6、LS6、L7、LS7 等
+  车型。功能上对应品类词 NOA。
+oem_mappings:
+  - { brand: 智己, name: IM AD, note: "Momenta 方案" }
+regulation:
+  in_regulation: false
+  note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2021", event: "随智己品牌首款车型发布" }
+  - { date: "2023", event: "城市领航功能开始落地" }
+confused_with: [noa]
+related: [noa, l-levels]

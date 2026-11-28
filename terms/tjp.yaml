@@ -1,0 +1,26 @@
+id: tjp
+term: TJP
+aliases:
+  zh: [交通拥堵领航, 拥堵自动驾驶]
+  en: [Traffic Jam Pilot, TJP]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  低速拥堵场景的自动驾驶功能概念：车辆在高速公路拥堵
+  （低速）条件下执行全部动态驾驶任务，驾驶员可在系统激活
+  期间转移注意力。该概念是 L3 落地的首个目标场景：
+  2017 年奥迪 A8 宣称搭载 Traffic Jam Pilot，后因法规原因
+  未向用户开放；2021 年奔驰 DRIVE PILOT 按 UN R157
+  在德国实现了该场景的量产（见 drive-pilot）。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 行业惯用词；UN R157（ALKS）规范的正类场景即拥堵低速 L3。
+evolution:
+  - { date: "2017", event: "奥迪 A8 宣称搭载 Traffic Jam Pilot，后未开放" }
+  - { date: "2021-12", event: "奔驰 DRIVE PILOT 按 UN R157 实现拥堵场景 L3 量产" }
+confused_with: [hwa]
+related: [drive-pilot, l-levels, tor, hwa]

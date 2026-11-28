@@ -1,0 +1,23 @@
+id: geofencing
+term: 地理围栏
+aliases:
+  zh: [电子围栏]
+  en: [Geofencing, Geofence]
+category: regulation
+domain: 标准
+
+std_definition: []
+
+industry_usage: >-
+  限定自动驾驶系统可运行地理区域的虚拟边界，是 ODD 的
+  地理维度实现手段。Robotaxi 运营许可通常以地理围栏划定
+  批准服务区域（如北京亦庄、武汉经开区、广州南沙等示范区），
+  超出围栏即超出系统合法运行范围。对 Robotaxi 产品，
+  "开了哪个城"实质是监管批准了哪片围栏。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 行业与监管通用做法，无单一定义条文；以各地方示范区管理办法为准。
+evolution: []
+confused_with: []
+related: [odd, safety-driver, functional-av]
