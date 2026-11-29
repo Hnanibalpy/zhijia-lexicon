@@ -28,5 +28,3 @@
 
 **相关**：[驾驶员脱离](driver-disengagement.md)、[Super Cruise](super-cruise.md)、[风险减缓功能](rmf.md)
 
----
-<sub>数据来源：[terms/dms.yaml](../terms/dms.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

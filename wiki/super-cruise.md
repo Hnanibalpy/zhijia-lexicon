@@ -37,5 +37,3 @@
 
 **相关**：[DMS](dms.md)、[驾驶员脱离](driver-disengagement.md)、[高精地图](hd-map.md)、[驾驶自动化分级](l-levels.md)
 
----
-<sub>数据来源：[terms/super-cruise.yaml](../terms/super-cruise.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

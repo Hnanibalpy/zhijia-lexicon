@@ -29,5 +29,3 @@
 
 **相关**：[泊车组合驾驶辅助系统](parking-cdas.md)、[AVP](avp.md)、[自动泊车系统](aps.md)
 
----
-<sub>数据来源：[terms/apa.yaml](../terms/apa.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

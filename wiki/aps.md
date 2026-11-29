@@ -32,5 +32,3 @@ WD 2025009048 尚处征求意见阶段，条款编号与内容可能变动，报
 
 **相关**：[泊车组合驾驶辅助系统](parking-cdas.md)、[ADS](ads.md)、[MRC](mrc.md)、[后援用户](fallback-user.md)、[ODC](odc.md)
 
----
-<sub>数据来源：[terms/aps.yaml](../terms/aps.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

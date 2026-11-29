@@ -28,5 +28,3 @@
 
 **相关**：[智能网联汽车](icv.md)、[地理围栏](geofencing.md)
 
----
-<sub>数据来源：[terms/functional-av.yaml](../terms/functional-av.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

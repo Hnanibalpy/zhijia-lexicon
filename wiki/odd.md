@@ -42,5 +42,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[DDT](ddt.md)、[MRC](mrc.md)、[ODC](odc.md)
 
----
-<sub>数据来源：[terms/odd.yaml](../terms/odd.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

@@ -32,5 +32,3 @@ GB 44721-2026 已发布、待实施；运营侧要求见《自动驾驶汽车运
 
 **相关**：[ADS](ads.md)、[后援用户](fallback-user.md)、[接管请求](tor.md)
 
----
-<sub>数据来源：[terms/remote-assistance.yaml](../terms/remote-assistance.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

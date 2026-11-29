@@ -38,5 +38,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[组合驾驶辅助](combined-driving-assist.md)、[FSD](fsd.md)、[ADS](ads.md)
 
----
-<sub>数据来源：[terms/autonomous-driving-term.yaml](../terms/autonomous-driving-term.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

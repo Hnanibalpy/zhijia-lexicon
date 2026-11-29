@@ -31,5 +31,3 @@ GB 39901-2025 强制性国标；欧盟 GSR II 已强制配备。
 
 **相关**：[驾驶自动化分级](l-levels.md)、[组合驾驶辅助](combined-driving-assist.md)
 
----
-<sub>数据来源：[terms/aeb.yaml](../terms/aeb.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

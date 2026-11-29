@@ -43,5 +43,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[ODD](odd.md)、[组合驾驶辅助](combined-driving-assist.md)
 
----
-<sub>数据来源：[terms/noa.yaml](../terms/noa.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

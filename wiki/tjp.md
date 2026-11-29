@@ -30,5 +30,3 @@
 
 **相关**：[DRIVE PILOT](drive-pilot.md)、[驾驶自动化分级](l-levels.md)、[接管请求](tor.md)、[HWA](hwa.md)
 
----
-<sub>数据来源：[terms/tjp.yaml](../terms/tjp.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

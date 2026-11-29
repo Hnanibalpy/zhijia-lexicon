@@ -36,5 +36,3 @@ GB 44721-2026 已发布、待实施；UN R157（ALKS）同样要求 MRM 能力�
 
 **相关**：[MRC](mrc.md)、[接管请求](tor.md)、[风险减缓功能](rmf.md)、[后援用户](fallback-user.md)
 
----
-<sub>数据来源：[terms/mrm.yaml](../terms/mrm.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

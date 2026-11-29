@@ -38,5 +38,3 @@ L2 级系统退出时通常为告警加功能退出，法规不要求 L2 具备 
 
 **相关**：[驾驶自动化分级](l-levels.md)、[接管请求](tor.md)、[ODD](odd.md)、[MRM](mrm.md)、[风险减缓功能](rmf.md)
 
----
-<sub>数据来源：[terms/mrc.yaml](../terms/mrc.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

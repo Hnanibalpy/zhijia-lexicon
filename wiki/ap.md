@@ -36,5 +36,3 @@
 
 **相关**：[FSD](fsd.md)、[驾驶自动化分级](l-levels.md)、[ACC](acc.md)、[LCC](lcc.md)
 
----
-<sub>数据来源：[terms/ap.yaml](../terms/ap.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

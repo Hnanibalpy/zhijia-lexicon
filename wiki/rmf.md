@@ -35,5 +35,3 @@ GB 47955-2026 已发布、待实施。
 
 **相关**：[驾驶员脱离](driver-disengagement.md)、[MRC](mrc.md)、[MRM](mrm.md)、[组合驾驶辅助](combined-driving-assist.md)
 
----
-<sub>数据来源：[terms/rmf.yaml](../terms/rmf.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

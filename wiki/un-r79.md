@@ -24,5 +24,3 @@
 
 **相关**：[泊车组合驾驶辅助系统](parking-cdas.md)、[AVP](avp.md)、[UN R157](un-r157.md)
 
----
-<sub>数据来源：[terms/un-r79.yaml](../terms/un-r79.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

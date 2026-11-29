@@ -32,5 +32,3 @@ GB 47955-2026 已发布、待实施，该分类为强制性国标口径。
 
 **相关**：[组合驾驶辅助](combined-driving-assist.md)、[NOA](noa.md)、[ODD](odd.md)、[驾驶自动化分级](l-levels.md)、[泊车组合驾驶辅助系统](parking-cdas.md)
 
----
-<sub>数据来源：[terms/nav-pilot-cdas.yaml](../terms/nav-pilot-cdas.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

@@ -27,5 +27,3 @@
 
 **相关**：[端到端](e2e.md)、[世界模型](world-model.md)
 
----
-<sub>数据来源：[terms/data-loop.yaml](../terms/data-loop.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

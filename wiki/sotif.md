@@ -35,5 +35,3 @@ GB 47955-2026 / GB 44721-2026 的安全概念条款均涵盖预期功能安全�
 
 **相关**：[驾驶自动化分级](l-levels.md)、[ODD](odd.md)、[安全档案](safety-case.md)
 
----
-<sub>数据来源：[terms/sotif.yaml](../terms/sotif.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

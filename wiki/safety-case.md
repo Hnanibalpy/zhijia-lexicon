@@ -29,5 +29,3 @@ GB 44721-2026 已发布、待实施。
 
 **相关**：[SOTIF](sotif.md)、[ADS](ads.md)、[ODC](odc.md)
 
----
-<sub>数据来源：[terms/safety-case.yaml](../terms/safety-case.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

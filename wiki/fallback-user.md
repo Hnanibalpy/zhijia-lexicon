@@ -29,5 +29,3 @@ GB 44721-2026 已发布、待实施。
 
 **相关**：[接管请求](tor.md)、[ADS](ads.md)、[MRC](mrc.md)、[MRM](mrm.md)、[驾驶自动化分级](l-levels.md)
 
----
-<sub>数据来源：[terms/fallback-user.yaml](../terms/fallback-user.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

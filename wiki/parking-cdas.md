@@ -32,5 +32,3 @@ WD 2025005898 尚处征求意见阶段，条款编号与内容可能变动，报
 
 **相关**：[组合驾驶辅助](combined-driving-assist.md)、[自动泊车系统](aps.md)、[驾驶员脱离](driver-disengagement.md)、[ODD](odd.md)
 
----
-<sub>数据来源：[terms/parking-cdas.yaml](../terms/parking-cdas.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

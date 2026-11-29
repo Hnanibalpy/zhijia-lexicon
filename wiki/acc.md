@@ -23,5 +23,3 @@
 
 **相关**：[LCC](lcc.md)、[驾驶自动化分级](l-levels.md)、[组合驾驶辅助](combined-driving-assist.md)、[HWA](hwa.md)
 
----
-<sub>数据来源：[terms/acc.yaml](../terms/acc.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

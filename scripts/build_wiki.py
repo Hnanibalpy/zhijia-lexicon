@@ -127,8 +127,6 @@ def render(t, terms):
             out.append("**相关**：" + "、".join(link(terms, x) for x in rel))
             out.append("")
 
-    out.append("---")
-    out.append(f"<sub>数据来源：[terms/{t['id']}.yaml](../terms/{t['id']}.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>")
     out.append("")
     return "\n".join(out)
 

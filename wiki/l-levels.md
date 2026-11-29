@@ -43,5 +43,3 @@ GB/T 40429-2021 为国家推荐性标准；GB 47955-2026（L2）与 GB 44721-202
 
 **相关**：[ODD](odd.md)、[DDT](ddt.md)、[MRC](mrc.md)、[接管请求](tor.md)、[L2.9](l29.md)、[组合驾驶辅助](combined-driving-assist.md)
 
----
-<sub>数据来源：[terms/l-levels.yaml](../terms/l-levels.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

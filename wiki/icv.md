@@ -28,5 +28,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[功能型无人车](functional-av.md)
 
----
-<sub>数据来源：[terms/icv.yaml](../terms/icv.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

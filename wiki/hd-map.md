@@ -28,5 +28,3 @@
 
 **相关**：[端到端](e2e.md)、[Super Cruise](super-cruise.md)、[ODD](odd.md)
 
----
-<sub>数据来源：[terms/hd-map.yaml](../terms/hd-map.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

@@ -40,5 +40,3 @@ ODD 的上位概念：ODD 只管外部环境（道路、天气、光照）， OD
 
 **相关**：[ODD](odd.md)、[驾驶自动化分级](l-levels.md)、[DDT](ddt.md)
 
----
-<sub>数据来源：[terms/odc.yaml](../terms/odc.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

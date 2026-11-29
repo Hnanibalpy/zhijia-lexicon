@@ -38,5 +38,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[ODD](odd.md)、[接管请求](tor.md)
 
----
-<sub>数据来源：[terms/ddt.yaml](../terms/ddt.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

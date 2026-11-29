@@ -36,5 +36,3 @@
 
 **相关**：[NOP](nop.md)、[驾驶自动化分级](l-levels.md)、[自动驾驶](autonomous-driving-term.md)
 
----
-<sub>数据来源：[terms/nad.yaml](../terms/nad.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

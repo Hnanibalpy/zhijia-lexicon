@@ -38,5 +38,3 @@
 
 **相关**：[NCA](nca.md)、[ADS](ads.md)、[驾驶自动化分级](l-levels.md)、[NOA](noa.md)
 
----
-<sub>数据来源：[terms/ads-huawei.yaml](../terms/ads-huawei.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

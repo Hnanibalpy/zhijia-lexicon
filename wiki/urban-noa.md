@@ -30,5 +30,3 @@ NOA 功能按适用场景的市场划分：高速 NOA 适用于高速公路及 �
 
 **相关**：[NOA](noa.md)、[领航组合驾驶辅助系统](nav-pilot-cdas.md)、[ODD](odd.md)
 
----
-<sub>数据来源：[terms/urban-noa.yaml](../terms/urban-noa.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

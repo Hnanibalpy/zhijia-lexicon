@@ -23,5 +23,3 @@
 
 **相关**：[NOA](noa.md)、[领航组合驾驶辅助系统](nav-pilot-cdas.md)、[TJP](tjp.md)、[ACC](acc.md)、[LCC](lcc.md)
 
----
-<sub>数据来源：[terms/hwa.yaml](../terms/hwa.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

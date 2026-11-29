@@ -36,5 +36,3 @@
 
 **相关**：[驾驶自动化分级](l-levels.md)、[接管请求](tor.md)、[MRM](mrm.md)、[后援用户](fallback-user.md)、[TJP](tjp.md)
 
----
-<sub>数据来源：[terms/drive-pilot.yaml](../terms/drive-pilot.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

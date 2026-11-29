@@ -31,5 +31,3 @@ Robotaxi 商业化运营的核心合规成本项：从"车内安全员"到 "远�
 
 **相关**：[远程协助](remote-assistance.md)、[后援用户](fallback-user.md)、[地理围栏](geofencing.md)
 
----
-<sub>数据来源：[terms/safety-driver.yaml](../terms/safety-driver.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

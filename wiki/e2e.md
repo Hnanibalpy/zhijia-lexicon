@@ -30,5 +30,3 @@
 
 **相关**：[世界模型](world-model.md)、[数据闭环](data-loop.md)
 
----
-<sub>数据来源：[terms/e2e.yaml](../terms/e2e.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

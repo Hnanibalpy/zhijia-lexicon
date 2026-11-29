@@ -37,5 +37,3 @@ GB 44721-2026 术语为"介入请求"与"接管"；L3 准入试点对接管提�
 
 **相关**：[驾驶自动化分级](l-levels.md)、[DDT](ddt.md)、[MRC](mrc.md)、[后援用户](fallback-user.md)、[MRM](mrm.md)
 
----
-<sub>数据来源：[terms/tor.yaml](../terms/tor.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

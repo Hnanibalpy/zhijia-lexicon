@@ -36,5 +36,3 @@ GB 47955-2026 已发布、待实施；泊车强标征求意见稿定义范围不
 
 **相关**：[风险减缓功能](rmf.md)、[组合驾驶辅助](combined-driving-assist.md)、[接管请求](tor.md)
 
----
-<sub>数据来源：[terms/driver-disengagement.yaml](../terms/driver-disengagement.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

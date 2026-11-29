@@ -21,5 +21,3 @@
 
 **相关**：[ODD](odd.md)、[安全员](safety-driver.md)、[功能型无人车](functional-av.md)
 
----
-<sub>数据来源：[terms/geofencing.yaml](../terms/geofencing.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>

@@ -44,5 +44,3 @@ GB 44721-2026《智能网联汽车 自动驾驶系统安全要求》以该词命
 
 **相关**：[驾驶自动化分级](l-levels.md)、[DDT](ddt.md)、[乾崑 ADS](ads-huawei.md)、[后援用户](fallback-user.md)、[MRM](mrm.md)
 
----
-<sub>数据来源：[terms/ads.yaml](../terms/ads.yaml) · 本页由 scripts/build_wiki.py 自动生成</sub>
