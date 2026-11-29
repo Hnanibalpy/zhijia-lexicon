@@ -1,28 +1,30 @@
 id: l29
 term: L2.9
 aliases:
-  zh: [L2.9级]
-  en: [L2.5, L2.999, L2+, L2++]
+  zh:
+  - L2.9级
+  en:
+  - L2.5
+  - L2.999
+  - L2+
+  - L2++
 category: regulation
 domain: 市场
-
-std_definition:
-  text: ""  # GB/T 40429-2021 与 SAE J3016 均只定义整数等级，无该词定义
-  sources: []
-
-industry_usage: >-
-  部分车企在宣传资料中使用的分级表述，常见变体包括
-  L2.5 / L2.9 / L2.999 / L2+ / L2++。
-  GB/T 40429-2021 与 SAE J3016 中均只定义整数等级，
-  不存在小数点分级。按分级标准，L2 级系统中驾驶员
-  始终承担全部驾驶责任。2025 年宣传规范后，
-  此类表述在车企官方物料中减少。
+std_definition: []
+industry_usage: 部分车企在宣传资料中使用的分级表述，常见变体包括 L2.5 / L2.9 / L2.999 / L2+ / L2++。 GB/T 40429-2021
+  与 SAE J3016 中均只定义整数等级， 不存在小数点分级。按分级标准，L2 级系统中驾驶员 始终承担全部驾驶责任。2025 年宣传规范后， 此类表述在车企官方物料中减少。
 oem_mappings: []
 regulation:
   in_regulation: false
   note: 未出现在任何标准与法规文本中。
 evolution:
-  - { date: "2023", event: "开始出现在车企宣传物料中（行业观察）" }
-  - { date: "2025-04", event: "宣传规范后，官方物料中此类表述减少" }
-confused_with: [l-levels]
-related: [l-levels, odd, autonomous-driving-term]
+- date: '2023'
+  event: 开始出现在车企宣传物料中（行业观察）
+- date: 2025-04
+  event: 宣传规范后，官方物料中此类表述减少
+confused_with:
+- l-levels
+related:
+- l-levels
+- odd
+- autonomous-driving-term

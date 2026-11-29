@@ -1,26 +1,31 @@
 id: nca
 term: NCA
 aliases:
-  zh: [智驾领航辅助]
-  en: [Navigation Cruise Assist]
+  zh:
+  - 智驾领航辅助
+  en:
+  - Navigation Cruise Assist
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  华为对其领航辅助功能的商品名，属乾崑 ADS 智驾系统的功能之一，
-  覆盖高速与城区场景，搭载于问界、智界、享界、尊界、阿维塔等
-  华为智选车与 HI 模式车型。功能上对应品类词 NOA。
+std_definition: []
+industry_usage: 华为对其领航辅助功能的商品名，属乾崑 ADS 智驾系统的功能之一， 覆盖高速与城区场景，搭载于问界、智界、享界、尊界、阿维塔等 华为智选车与
+  HI 模式车型。功能上对应品类词 NOA。
 oem_mappings:
-  - { brand: 华为鸿蒙智行, name: NCA, note: "乾崑 ADS 各版本均含此功能" }
+- brand: 华为鸿蒙智行
+  name: NCA
+  note: 乾崑 ADS 各版本均含此功能
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2021-04", event: "随 HUAWEI ADS 首次亮相，领航功能命名 NCA" }
-  - { date: "2024-04", event: "品牌升级为乾崑智驾，NCA 名称沿用" }
-confused_with: [noa, ads-huawei]
-related: [noa, ads-huawei, l-levels]
+- date: 2021-04
+  event: 随 HUAWEI ADS 首次亮相，领航功能命名 NCA
+- date: 2024-04
+  event: 品牌升级为乾崑智驾，NCA 名称沿用
+confused_with:
+- noa
+- ads-huawei
+related:
+- noa
+- ads-huawei
+- l-levels

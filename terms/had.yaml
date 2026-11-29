@@ -1,25 +1,28 @@
 id: had
 term: HAD
 aliases:
-  zh: [小米智驾]
-  en: [Xiaomi HAD, Xiaomi Hyper Autonomous Driving]
+  zh:
+  - 小米智驾
+  en:
+  - Xiaomi HAD
+  - Xiaomi Hyper Autonomous Driving
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  小米汽车智驾系统的商品名，全称 Xiaomi Hyper Autonomous Driving，
-  搭载于 SU7、YU7 车型，官方资料称其支持无图城市领航功能。
+std_definition: []
+industry_usage: 小米汽车智驾系统的商品名，全称 Xiaomi Hyper Autonomous Driving， 搭载于 SU7、YU7 车型，官方资料称其支持无图城市领航功能。
 oem_mappings:
-  - { brand: 小米汽车, name: Xiaomi HAD, note: "SU7 / YU7 全系搭载" }
+- brand: 小米汽车
+  name: Xiaomi HAD
+  note: SU7 / YU7 全系搭载
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2024-03", event: "随 SU7 发布，智驾系统初期称 Xiaomi Pilot" }
-  - { date: "2025", event: "更名 Xiaomi HAD（Hyper Autonomous Driving）" }
+- date: 2024-03
+  event: 随 SU7 发布，智驾系统初期称 Xiaomi Pilot
+- date: '2025'
+  event: 更名 Xiaomi HAD（Hyper Autonomous Driving）
 confused_with: []
-related: [noa, l-levels]
+related:
+- noa
+- l-levels

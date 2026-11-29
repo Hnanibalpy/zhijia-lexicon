@@ -1,28 +1,35 @@
 id: nzp
 term: NZP
 aliases:
-  zh: [极氪自主领航, 浩瀚智驾]
-  en: [Navigation Zeekr Pilot]
+  zh:
+  - 极氪自主领航
+  - 浩瀚智驾
+  en:
+  - Navigation Zeekr Pilot
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  极氪对领航辅助功能的商品名，分高速 NZP 与城市 NZP。
-  2025 年起吉利集团采用统一智驾命名"千里浩瀚"（H1-H9 五档），
-  极氪自研体系对外称"浩瀚智驾"，NZP 名称沿用中。
-  功能上对应品类词 NOA。
+std_definition: []
+industry_usage: 极氪对领航辅助功能的商品名，分高速 NZP 与城市 NZP。 2025 年起吉利集团采用统一智驾命名"千里浩瀚"（H1-H9 五档），
+  极氪自研体系对外称"浩瀚智驾"，NZP 名称沿用中。 功能上对应品类词 NOA。
 oem_mappings:
-  - { brand: 极氪, name: NZP, note: "浩瀚智驾体系" }
-  - { brand: 吉利集团, name: 千里浩瀚 H1-H9, note: "集团统一命名，覆盖银河/领克/极氪" }
+- brand: 极氪
+  name: NZP
+  note: 浩瀚智驾体系
+- brand: 吉利集团
+  name: 千里浩瀚 H1-H9
+  note: 集团统一命名，覆盖银河/领克/极氪
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2022", event: "高速 NZP 开始推送" }
-  - { date: "2025-03", event: "吉利集团发布“千里浩瀚”统一命名体系，极氪自研分支称“浩瀚智驾”" }
-confused_with: [noa, qianli-haohan]
-related: [noa, qianli-haohan, l-levels]
+- date: '2022'
+  event: 高速 NZP 开始推送
+- date: 2025-03
+  event: 吉利集团发布“千里浩瀚”统一命名体系，极氪自研分支称“浩瀚智驾”
+confused_with:
+- noa
+- qianli-haohan
+related:
+- noa
+- qianli-haohan
+- l-levels

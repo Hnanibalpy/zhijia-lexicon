@@ -51,7 +51,7 @@ def render_table(terms) -> str:
     for t in terms:
         aliases = (t.get("aliases") or {})
         aka = "、".join((aliases.get("zh") or [])[:3])
-        cell_term = f"[{t['term']}](./terms/{t['id']}.yaml)"
+        cell_term = f"[{t['term']}](./wiki/{t['id']}.md)"
         lines.append(f"| {cell_term} | {aka} | {first_sentence(t.get('industry_usage', ''))} |")
     return "\n".join(lines)
 

@@ -1,32 +1,39 @@
 id: ads-huawei
 term: 乾崑 ADS
 aliases:
-  zh: [华为ADS, 乾崑智驾]
-  en: [HUAWEI ADS, HUAWEI Advanced Driving System]
+  zh:
+  - 华为ADS
+  - 乾崑智驾
+  en:
+  - HUAWEI ADS
+  - HUAWEI Advanced Driving System
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System），
-  2024 年起品牌升级为"乾崑智驾"，系统称乾崑 ADS，按代际迭代
-  （ADS 2.0 → 3.0 → 4）。功能层面对外使用 NCA（智驾领航辅助）。
-  搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件
-  供应商模式（HI / HI Plus）输出。
-  注意：其缩写与标准术语 ADS（Automated Driving System，
-  专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
+std_definition: []
+industry_usage: 华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System）， 2024 年起品牌升级为"乾崑智驾"，系统称乾崑
+  ADS，按代际迭代 （ADS 2.0 → 3.0 → 4）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件
+  供应商模式（HI / HI Plus）输出。 注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
 oem_mappings:
-  - { brand: 华为, name: "乾崑 ADS", note: "功能名 NCA；版本号持续迭代" }
+- brand: 华为
+  name: 乾崑 ADS
+  note: 功能名 NCA；版本号持续迭代
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2021-04", event: "HUAWEI ADS 首次亮相（极狐阿尔法 S HI 版）" }
-  - { date: "2023-04", event: "ADS 2.0 发布，提出不依赖高精地图方案" }
-  - { date: "2024-04", event: "品牌升级为“乾崑智驾”" }
-  - { date: "2025-04", event: "乾崑 ADS 4 发布" }
-confused_with: [ads, nca]
-related: [nca, ads, l-levels, noa]
+- date: 2021-04
+  event: HUAWEI ADS 首次亮相（极狐阿尔法 S HI 版）
+- date: 2023-04
+  event: ADS 2.0 发布，提出不依赖高精地图方案
+- date: 2024-04
+  event: 品牌升级为“乾崑智驾”
+- date: 2025-04
+  event: 乾崑 ADS 4 发布
+confused_with:
+- ads
+- nca
+related:
+- nca
+- ads
+- l-levels
+- noa

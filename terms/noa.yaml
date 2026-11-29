@@ -1,37 +1,53 @@
 id: noa
 term: NOA
 aliases:
-  zh: [导航辅助驾驶, 领航辅助驾驶, 领航辅助]
-  en: [Navigate on Autopilot]
+  zh:
+  - 导航辅助驾驶
+  - 领航辅助驾驶
+  - 领航辅助
+  en:
+  - Navigate on Autopilot
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""  # 无标准定义，属行业惯用词
-  sources: []
-
-industry_usage: >-
-  指车辆按导航路线从起点到终点的领航辅助功能：自动跟车、变道超车、
-  上下匝道、通过路口。按适用场景分为高速 NOA 与城区 NOA。
-  该词由特斯拉最早使用，后被行业泛用为品类词。按 GB/T 40429-2021，
-  目前量产车上的 NOA 类功能均属 L2 级组合驾驶辅助，驾驶员承担
-  全部驾驶责任。不同车企对该功能使用各自的商品名（见 oem_mappings）。
+std_definition: []
+industry_usage: 指车辆按导航路线从起点到终点的领航辅助功能：自动跟车、变道超车、 上下匝道、通过路口。按适用场景分为高速 NOA 与城区 NOA。
+  该词由特斯拉最早使用，后被行业泛用为品类词。按 GB/T 40429-2021， 目前量产车上的 NOA 类功能均属 L2 级组合驾驶辅助，驾驶员承担 全部驾驶责任。不同车企对该功能使用各自的商品名（见
+  oem_mappings）。
 oem_mappings:
-  - { brand: 特斯拉, name: NOA, note: "Navigate on Autopilot" }
-  - { brand: 小鹏, name: NGP / XNGP, note: "Navigation Guided Pilot，全场景版为 XNGP" }
-  - { brand: 华为鸿蒙智行, name: NCA, note: "智驾领航辅助，乾崑 ADS 系统功能" }
-  - { brand: 蔚来, name: NOP / NOP+, note: "Navigate on Pilot" }
-  - { brand: 理想, name: NOA, note: "AD Max / AD Pro 平台的功能名称" }
-  - { brand: 极氪, name: NZP, note: "浩瀚智驾体系" }
+- brand: 特斯拉
+  name: NOA
+  note: Navigate on Autopilot
+- brand: 小鹏
+  name: NGP / XNGP
+  note: Navigation Guided Pilot，全场景版为 XNGP
+- brand: 华为鸿蒙智行
+  name: NCA
+  note: 智驾领航辅助，乾崑 ADS 系统功能
+- brand: 蔚来
+  name: NOP / NOP+
+  note: Navigate on Pilot
+- brand: 理想
+  name: NOA
+  note: AD Max / AD Pro 平台的功能名称
+- brand: 极氪
+  name: NZP
+  note: 浩瀚智驾体系
 regulation:
   in_regulation: false
-  note: >-
-    该词未出现在法规与标准文本中。2025 年市监总局、工信部宣传规范
-    （征求意见稿）要求使用"组合驾驶辅助"等规范术语。
+  note: 该词未出现在法规与标准文本中。2025 年市监总局、工信部宣传规范 （征求意见稿）要求使用"组合驾驶辅助"等规范术语。
 evolution:
-  - { date: "2018-10", event: "特斯拉推送 Navigate on Autopilot，该词首次进入乘用车功能命名" }
-  - { date: "2021-01", event: "小鹏推送高速 NGP，国内车企开始使用各自商品名" }
-  - { date: "2023", event: "各品牌城区领航功能陆续落地，NOA 泛化为品类词" }
-  - { date: "2025-04", event: "宣传规范后，官方物料逐步改用“领航辅助”“组合驾驶辅助”等表述" }
-confused_with: [ads-huawei, fsd]
-related: [l-levels, odd, combined-driving-assist]
+- date: 2018-10
+  event: 特斯拉推送 Navigate on Autopilot，该词首次进入乘用车功能命名
+- date: 2021-01
+  event: 小鹏推送高速 NGP，国内车企开始使用各自商品名
+- date: '2023'
+  event: 各品牌城区领航功能陆续落地，NOA 泛化为品类词
+- date: 2025-04
+  event: 宣传规范后，官方物料逐步改用“领航辅助”“组合驾驶辅助”等表述
+confused_with:
+- ads-huawei
+- fsd
+related:
+- l-levels
+- odd
+- combined-driving-assist

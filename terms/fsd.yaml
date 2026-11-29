@@ -1,35 +1,41 @@
 id: fsd
 term: FSD
 aliases:
-  zh: [完全自动驾驶能力, 特斯拉FSD]
-  en: [Full Self-Driving, Full Self-Driving (Supervised)]
+  zh:
+  - 完全自动驾驶能力
+  - 特斯拉FSD
+  en:
+  - Full Self-Driving
+  - Full Self-Driving (Supervised)
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  特斯拉高阶辅助驾驶软件包的商品名，现官方名称为
-  Full Self-Driving (Supervised)。特斯拉产品文档将其定义为
-  需要驾驶员持续监督的功能，按 SAE J3016 分级属于 L2 级。
-  其另有两档辅助驾驶产品：AP（基础版）与 EAP（增强版）。
-  美国加州 DMV 于 2022 年就该命名提起行政指控，认为其构成误导；
-  此后特斯拉在名称中增加 (Supervised) 后缀。中国市场受数据安全
-  与测绘监管约束，功能开放范围与北美版本不同。
+std_definition: []
+industry_usage: 特斯拉高阶辅助驾驶软件包的商品名，现官方名称为 Full Self-Driving (Supervised)。特斯拉产品文档将其定义为
+  需要驾驶员持续监督的功能，按 SAE J3016 分级属于 L2 级。 其另有两档辅助驾驶产品：AP（基础版）与 EAP（增强版）。 美国加州 DMV 于 2022
+  年就该命名提起行政指控，认为其构成误导； 此后特斯拉在名称中增加 (Supervised) 后缀。中国市场受数据安全 与测绘监管约束，功能开放范围与北美版本不同。
 oem_mappings:
-  - { brand: 特斯拉, name: "FSD (Supervised)", note: "另有 AP、EAP 两档" }
+- brand: 特斯拉
+  name: FSD (Supervised)
+  note: 另有 AP、EAP 两档
 regulation:
   in_regulation: false
-  note: >-
-    商品名，未出现在中国法规文本中。按 2025 年宣传规范，
-    国内宣传资料中该名称不直译使用。
+  note: 商品名，未出现在中国法规文本中。按 2025 年宣传规范， 国内宣传资料中该名称不直译使用。
 evolution:
-  - { date: "2016-10", event: "FSD 作为付费选项随 Autopilot 2.0 硬件推出" }
-  - { date: "2020-10", event: "FSD Beta 向部分用户推送" }
-  - { date: "2022-05", event: "美国加州 DMV 就该命名提起行政指控" }
-  - { date: "2024-01", event: "官方名称增加 (Supervised) 后缀" }
-  - { date: "2025-02", event: "在中国市场推送相关功能，官方中文物料称“智能辅助驾驶”" }
-confused_with: [noa, l-levels, autonomous-driving-term]
-related: [noa, l-levels, autonomous-driving-term]
+- date: 2016-10
+  event: FSD 作为付费选项随 Autopilot 2.0 硬件推出
+- date: 2020-10
+  event: FSD Beta 向部分用户推送
+- date: 2022-05
+  event: 美国加州 DMV 就该命名提起行政指控
+- date: 2024-01
+  event: 官方名称增加 (Supervised) 后缀
+- date: 2025-02
+  event: 在中国市场推送相关功能，官方中文物料称“智能辅助驾驶”
+confused_with:
+- noa
+- l-levels
+- autonomous-driving-term
+related:
+- noa
+- l-levels
+- autonomous-driving-term

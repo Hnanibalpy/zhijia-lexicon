@@ -1,27 +1,29 @@
 id: ad-max
 term: AD Max
 aliases:
-  zh: [理想AD Max]
-  en: [AD Pro]
+  zh:
+  - 理想AD Max
+  en:
+  - AD Pro
 category: nav-assist
 domain: 市场
-
-std_definition:
-  text: ""
-  sources: []
-
-industry_usage: >-
-  理想汽车智驾平台的商品名，分两档：AD Max（激光雷达 + 高算力平台，
-  完整功能）与 AD Pro（视觉方案，功能子集）。功能层面对外使用
-  高速 NOA、城市 NOA 等品类词描述。两档硬件配置不同，
-  对应的能力边界不同。
+std_definition: []
+industry_usage: 理想汽车智驾平台的商品名，分两档：AD Max（激光雷达 + 高算力平台， 完整功能）与 AD Pro（视觉方案，功能子集）。功能层面对外使用
+  高速 NOA、城市 NOA 等品类词描述。两档硬件配置不同， 对应的能力边界不同。
 oem_mappings:
-  - { brand: 理想, name: "AD Max / AD Pro", note: "硬件档位决定功能范围" }
+- brand: 理想
+  name: AD Max / AD Pro
+  note: 硬件档位决定功能范围
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2022-09", event: "随理想 L8/L9 发布，智驾平台命名 AD Max / AD Pro" }
-  - { date: "2024-07", event: "AD Max 全量推送无图城市 NOA" }
-confused_with: [ads-huawei]
-related: [noa, l-levels]
+- date: 2022-09
+  event: 随理想 L8/L9 发布，智驾平台命名 AD Max / AD Pro
+- date: 2024-07
+  event: AD Max 全量推送无图城市 NOA
+confused_with:
+- ads-huawei
+related:
+- noa
+- l-levels
