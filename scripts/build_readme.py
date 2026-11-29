@@ -47,7 +47,7 @@ def load_terms():
 
 
 def render_table(terms) -> str:
-    lines = ["| 词条 | 也叫 | 一句话 |", "|---|---|---|"]
+    lines = ["| 词条 | 其他名称 | 描述 |", "|---|---|---|"]
     for t in terms:
         aliases = (t.get("aliases") or {})
         aka = "、".join((aliases.get("zh") or [])[:3])
