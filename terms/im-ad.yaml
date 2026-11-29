@@ -18,7 +18,7 @@ regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
-  - { date: "2021", event: "随智己品牌首款车型发布" }
+  - { date: "2021-04", event: "随智己 L7 亮相首次发布" }
   - { date: "2023", event: "城市领航功能开始落地" }
 confused_with: [noa]
 related: [noa, l-levels]
