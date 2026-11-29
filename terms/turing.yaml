@@ -1,0 +1,25 @@
+id: turing
+term: 图灵
+aliases:
+  zh: [图灵架构, 小鹏图灵]
+  en: [Turing Architecture]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  小鹏汽车 2026 年 11 月科技日发布的"图灵具身智能架构"，
+  为其智驾与具身智能技术体系名，包含 VLA 3.0（视觉-语言-动作
+  模型，见 world-model）。此前"图灵"为小鹏自研智驾芯片的
+  名称（图灵芯片），现扩展为整体技术架构名，引用时需注意
+  芯片与架构两种语境。
+oem_mappings:
+  - { brand: 小鹏, name: "图灵具身智能架构", note: "含 VLA 3.0；图灵芯片为同名词" }
+regulation:
+  in_regulation: false
+  note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2026-11", event: "小鹏科技日发布图灵具身智能架构（含 VLA 3.0）" }
+confused_with: [world-model]
+related: [ngp, world-model, e2e]

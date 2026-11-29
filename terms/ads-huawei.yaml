@@ -11,8 +11,9 @@ category: nav-assist
 domain: 市场
 std_definition: []
 industry_usage: 华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System）， 2024 年起品牌升级为"乾崑智驾"，系统称乾崑
-  ADS，按代际迭代 （ADS 2.0 → 3.0 → 4）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件
-  供应商模式（HI / HI Plus）输出。 注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
+  ADS，按代际迭代 （ADS 2.0 → 3.0 → 4 → 5）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件
+  供应商模式（HI / HI Plus）输出。2026 年 11 月华为乾崑生态大会发布 智驾新品牌"星驰"（见 xingchi），形成乾崑/星驰双产品线。
+  注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
 oem_mappings:
 - brand: 华为
   name: 乾崑 ADS
@@ -29,6 +30,8 @@ evolution:
   event: 品牌升级为“乾崑智驾”
 - date: 2025-04
   event: 乾崑 ADS 4 发布
+- date: 2026-11
+  event: 乾崑生态大会发布智驾新品牌“星驰”；ADS 5 随问界新 M7 预售亮相
 confused_with:
 - ads
 - nca
@@ -37,3 +40,4 @@ related:
 - ads
 - l-levels
 - noa
+- xingchi

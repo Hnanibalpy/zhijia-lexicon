@@ -1,0 +1,25 @@
+id: dbw
+term: 线控底盘
+aliases:
+  zh: [线控数字底盘, 全线控底盘]
+  en: [Drive-by-Wire, DBW, X-by-Wire]
+category: core-concept
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  以电信号取代机械/液压连接实现转向、制动、驱动控制的
+  底盘系统（线控转向、线控制动等）。它使车辆运动控制可以
+  由计算系统直接执行，是高阶驾驶辅助与自动驾驶系统
+  在执行层的硬件前提。2026 年 11 月比亚迪第三代唐首发
+  "线控数字底盘"，将转向与制动全线控配置带入 20 万级车型。
+oem_mappings:
+  - { brand: 比亚迪, name: 线控数字底盘, note: "第三代唐首发（2026-11）" }
+regulation:
+  in_regulation: false
+  note: 行业技术词，无标准定义。
+evolution:
+  - { date: "2026-11", event: "比亚迪第三代唐首发线控数字底盘，全线控进入 20 万级" }
+confused_with: []
+related: [e2e, l-levels]

@@ -1,0 +1,26 @@
+id: cybercab
+term: Cybercab
+aliases:
+  zh: [特斯拉无人驾驶出租车]
+  en: [Tesla Cybercab]
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  特斯拉 Robotaxi 专用车型，无方向盘与踏板设计，依赖
+  FSD 系统运行。2026 年 11 月面向个人用户开售：裸车价
+  $29,999，需订阅 FSD（$299/月），附带地理围栏使用条款。
+  其商业模式为"个人持有 + 软件订阅 + 限定区域使用"，
+  与 Robotaxi 车队运营模式并存。
+oem_mappings:
+  - { brand: 特斯拉, name: Cybercab, note: "Robotaxi 专用车型，依赖 FSD" }
+regulation:
+  in_regulation: false
+  note: 商品名；运营合规以销售地法规与围栏条款为准。
+evolution:
+  - { date: "2024-10", event: "Cybercab 首次发布（概念车）" }
+  - { date: "2026-11", event: "面向个人用户开售，$29,999 + $299/月 FSD 订阅" }
+confused_with: []
+related: [fsd, geofencing, safety-driver]

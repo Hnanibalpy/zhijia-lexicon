@@ -1,7 +1,7 @@
 # FSD
 
 > 市场名词 · 功能与商品名
-> 其他名称：完全自动驾驶能力、特斯拉FSD；英文：Full Self-Driving、Full Self-Driving (Supervised)
+> 其他名称：完全自动驾驶能力、特斯拉FSD；英文：Full Self-Driving、Full Self-Driving (Supervised)、TAD、Tesla Assisted Driving
 
 ## 标准定义
 
@@ -32,6 +32,7 @@
 | 2022-05 | 美国加州 DMV 就该命名提起行政指控 |
 | 2024-01 | 官方名称增加 (Supervised) 后缀 |
 | 2025-02 | 在中国市场推送相关功能，官方中文物料称“智能辅助驾驶” |
+| 2026-10 | 欧洲市场官网更名为 Tesla Assisted Driving（TAD），并与德国交通部达成限速一致 |
 
 ## 相关词条
 

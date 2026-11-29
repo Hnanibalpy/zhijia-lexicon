@@ -7,6 +7,8 @@ aliases:
   en:
   - Full Self-Driving
   - Full Self-Driving (Supervised)
+  - TAD
+  - Tesla Assisted Driving
 category: nav-assist
 domain: 市场
 std_definition: []
@@ -31,6 +33,8 @@ evolution:
   event: 官方名称增加 (Supervised) 后缀
 - date: 2025-02
   event: 在中国市场推送相关功能，官方中文物料称“智能辅助驾驶”
+- date: 2026-10
+  event: 欧洲市场官网更名为 Tesla Assisted Driving（TAD），并与德国交通部达成限速一致
 confused_with:
 - noa
 - l-levels

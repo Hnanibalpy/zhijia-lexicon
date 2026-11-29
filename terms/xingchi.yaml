@@ -1,0 +1,24 @@
+id: xingchi
+term: 星驰
+aliases:
+  zh: [华为星驰]
+  en: []
+category: nav-assist
+domain: 市场
+
+std_definition: []
+
+industry_usage: >-
+  华为 2026 年 11 月乾崑生态大会发布的智驾新品牌，与乾崑
+  形成双产品线分层运营。截至收录时，两个品牌在产品定位、
+  搭载车型与功能差异上的官方披露有限，具体分工以华为
+  官方资料为准。
+oem_mappings:
+  - { brand: 华为, name: 星驰, note: "与乾崑 ADS 双产品线，见 ads-huawei" }
+regulation:
+  in_regulation: false
+  note: 商品名，未出现在法规文本中。
+evolution:
+  - { date: "2026-11", event: "乾崑生态大会发布智驾新品牌“星驰”" }
+confused_with: []
+related: [ads-huawei, nca]
