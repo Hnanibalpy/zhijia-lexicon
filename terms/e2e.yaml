@@ -21,7 +21,7 @@ regulation:
   in_regulation: false
   note: 技术路线词，无标准定义。
 evolution:
-  - { date: "2023-11", event: "特斯拉 FSD V12 推送，端到端路线进入量产视野" }
+  - { date: "2023-12", event: "特斯拉 FSD V12 推送，端到端路线进入量产视野" }
   - { date: "2024", event: "国内主要智驾厂商陆续宣布转向端到端架构" }
 confused_with: [world-model]
 related: [world-model, data-loop]

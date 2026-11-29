@@ -14,6 +14,7 @@ std_definition:
       法规。与智驾直接相关的遥控泊车（RCP, Remote Control
       Parking）条款约束：操作者距车距离不超过 6 m；
       操作需持续确认（松手即停）；泊车过程车速受限（≤2 km/h）。
+    note: 上述参数依据二手研究整理，待对照 UN R79 原文复核
 
 industry_usage: >-
   中国车企出海欧洲时，离车泊车（人在车外的遥控/记忆泊车）

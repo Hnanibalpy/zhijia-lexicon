@@ -23,6 +23,6 @@ regulation:
   note: 测绘资质与地理信息安全受《测绘法》及自然资源部相关规定约束。
 evolution:
   - { date: "2022-08", event: "自然资源部发文规范智能网联汽车测绘地理信息安全" }
-  - { date: "2023", event: "国内主要车企陆续宣布转向重感知、轻地图路线" }
+  - { date: "2023", event: "多家车企陆续宣布转向重感知、轻地图路线（行业观察，无单一来源）" }
 confused_with: []
 related: [e2e, super-cruise, odd]
