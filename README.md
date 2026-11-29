@@ -104,13 +104,12 @@
 ```
 terms/          词条，一词一文件（YAML）
 SCHEMA.md       词条字段定义、收录标准、写作纪律
-inbox/          新词雷达捕获的候选词（待人工周审）
+inbox/          新词雷达捕获的候选词
 scripts/        维护脚本（README 词条总览由 build_readme.py 自动生成）
 ```
 
 ## 贡献
 
-发现错误直接提 Issue 或 PR。审核标准见 SCHEMA.md：
-**可核查是底线**——每个定义必须能指回标准条款或公开官方资料。
+发现错误直接提 Issue 或 PR，审核标准见 SCHEMA.md。
 
 License: CC BY-SA 4.0
