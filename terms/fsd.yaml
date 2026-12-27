@@ -12,16 +12,18 @@ aliases:
 category: nav-assist
 domain: 市场
 std_definition: []
-industry_usage: 特斯拉高阶辅助驾驶软件包的商品名，现官方名称为 Full Self-Driving (Supervised)。特斯拉产品文档将其定义为
-  需要驾驶员持续监督的功能，按 SAE J3016 分级属于 L2 级。 其另有两档辅助驾驶产品：AP（基础版）与 EAP（增强版）。 美国加州 DMV 于 2022
-  年就该命名提起行政指控，认为其构成误导； 此后特斯拉在名称中增加 (Supervised) 后缀。中国市场受数据安全 与测绘监管约束，功能开放范围与北美版本不同。
+industry_usage: 特斯拉高阶辅助驾驶软件包的商品名，现官方名称为 Full Self-Driving (Supervised)。特斯拉产品文档将其定义为 需要驾驶员持续监督的功能，按 SAE
+  J3016 分级属于 L2 级。 其另有两档辅助驾驶产品：AP（基础版）与 EAP（增强版）。 美国加州 DMV 于 2022 年就该命名提起行政指控，认为其构成误导； 此后特斯拉在名称中增加 (Supervised)
+  后缀。中国市场受数据安全 与测绘监管约束，功能开放范围与北美版本不同。 12/21 瑞士正式推送 TAD（CHF 99/月、ASTRA 独立批准、仅 HW4，仍为 L2 监督式）；12/22 假日更新
+  2026.44.25.11 / FSD v15.1.4 分批推送。
 oem_mappings:
 - brand: 特斯拉
   name: FSD (Supervised)
   note: 另有 AP、EAP 两档
 regulation:
   in_regulation: false
-  note: 商品名，未出现在中国法规文本中。按 2025 年宣传规范， 国内宣传资料中该名称不直译使用。
+  note: 商品名，未出现在中国法规文本中。按 2025 年宣传规范， 国内宣传资料中该名称不直译使用。 12/21 瑞士 ASTRA 确认批准并正式推送（Teslarati 口径；gettesla
+    称官网未单独公告）；欧盟 27 国仍待欧委会 2027/1 正式决定。
 evolution:
 - date: 2016-10
   event: FSD 作为付费选项随 Autopilot 2.0 硬件推出
@@ -35,6 +37,10 @@ evolution:
   event: 在中国市场推送相关功能，官方中文物料称“智能辅助驾驶”
 - date: 2026-10
   event: 欧洲市场官网更名为 Tesla Assisted Driving（TAD），并与德国交通部达成限速一致
+- date: '2026-12-21'
+  event: 瑞士正式上线 TAD（CHF 99/月，仅 HW4，ASTRA 批准）。
+- date: '2026-12-22'
+  event: 2026 假日更新 2026.44.25.11 / FSD（Supervised）v15.1.4 推送；关键接管率改善 25 倍为企业口径，未披露基线。
 confused_with:
 - noa
 - l-levels

@@ -1,0 +1,28 @@
+id: rcm-2
+term: 追尾碰撞预警及避让辅助（RCM 2.0）
+aliases:
+  zh:
+  - 追尾碰撞预警及避让辅助
+  - RCM 2.0
+  en:
+  - RCM 2.0
+  - Rear Collision Mitigation 2.0
+category: nav-assist
+domain: 市场
+std_definition: []
+industry_usage: 蔚来官网所述「行业首创追尾碰撞预警及避让辅助 RCM 2.0」；与前向 AEB 不同，指向后碰撞预警与避让，功能边界待官方说明。
+oem_mappings:
+- brand: 蔚来
+  name: RCM 2.0
+  note: 官网原文，企业「行业首创」表述不作评价
+regulation:
+  in_regulation: false
+  note: 功能商品名，未出现在法规文本中。
+evolution:
+- date: '2026-12-19'
+  event: 蔚来官网 12-19 提及追尾碰撞预警及避让辅助 RCM 2.0。
+confused_with:
+- aeb
+related:
+- aeb
+- world-model

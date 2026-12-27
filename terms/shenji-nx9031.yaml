@@ -1,0 +1,26 @@
+id: shenji-nx9031
+term: 神玑 NX9031
+aliases:
+  zh:
+  - 神玑 NX9031
+  - 神玑
+  en:
+  - Shenji NX9031
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 蔚来车规级 5nm 高阶智驾芯片；官网原文「行业首颗车规级 5nm 高阶智驾芯片神玑 NX9031，并应用蔚来世界模型 NWM 3.0」。
+oem_mappings:
+- brand: 蔚来
+  name: 神玑 NX9031
+  note: 蔚来官网 2026-12-19 原文
+regulation:
+  in_regulation: false
+  note: 芯片产品名，未出现在法规文本中。
+evolution:
+- date: '2026-12-19'
+  event: 蔚来官网确认神玑 NX9031 搭载并配合 NWM 3.0。
+confused_with: []
+related:
+- world-model
+- shenji-nx9031

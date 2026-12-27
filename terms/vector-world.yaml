@@ -1,0 +1,26 @@
+id: vector-world
+term: Vector World（博世世界模型）
+aliases:
+  zh:
+  - Vector World
+  en:
+  - Vector World
+  - Bosch World Model
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 博世世界模型命名，媒体口径；与世界模型通用词的区别在于厂商实现。
+oem_mappings:
+- brand: 博世
+  name: Vector World
+  note: 盖世汽车 12-23
+regulation:
+  in_regulation: false
+  note: 企业模型名，无标准定义。
+evolution:
+- date: '2026-12-23'
+  event: 盖世汽车 12-23 报道博世 Vector World 世界模型。
+confused_with:
+- world-model
+related:
+- world-model

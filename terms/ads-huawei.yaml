@@ -10,14 +10,20 @@ aliases:
 category: nav-assist
 domain: 市场
 std_definition: []
-industry_usage: 华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System）， 2024 年起品牌升级为"乾崑智驾"，系统称乾崑
-  ADS，按代际迭代 （ADS 2.0 → 3.0 → 4 → 5）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件
-  供应商模式（HI / HI Plus）输出。2026 年 11 月华为乾崑生态大会发布 智驾新品牌"星驰"（见 xingchi），形成乾崑/星驰双产品线。
-  注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
+industry_usage: 华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System）， 2024 年起品牌升级为"乾崑智驾"，系统称乾崑 ADS，按代际迭代
+  （ADS 2.0 → 3.0 → 4 → 5）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件 供应商模式（HI / HI Plus）输出。2026
+  年 11 月华为乾崑生态大会发布 智驾新品牌"星驰"（见 xingchi），形成乾崑/星驰双产品线。 注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
+  12/18—12/19 媒体线新增 ADS 5 Pro 首搭华境 S 五座版（含舱内激光雷达 Limera）、ADS 5 搭载启境 GX7 / 奕境 X9、CAS 5.0 全向防碰撞；均待官方资料核实。
 oem_mappings:
 - brand: 华为
   name: 乾崑 ADS
   note: 功能名 NCA；版本号持续迭代
+- brand: 华境
+  name: 乾崑 ADS 5 Pro × 华境 S 五座版
+  note: 媒体口径，含 Limera 舱内激光雷达
+- brand: 启境/奕境
+  name: 乾崑 ADS 5 × 启境 GX7 / 奕境 X9
+  note: 媒体口径
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
@@ -32,6 +38,8 @@ evolution:
   event: 乾崑 ADS 4 发布
 - date: 2026-11
   event: 乾崑生态大会发布智驾新品牌“星驰”；ADS 5 随问界新 M7 预售亮相
+- date: '2026-12-19'
+  event: ADS 5 新增华境 S 五座版、启境 GX7、奕境 X9 搭载关系（媒体口径）。
 confused_with:
 - ads
 - nca

@@ -1,0 +1,26 @@
+id: horizon-starry-6p
+term: 地平线星空 Starry 6P（舱驾融合芯片）
+aliases:
+  zh:
+  - 星空 6P
+  - Starry 6P
+  en:
+  - Horizon Starry 6P
+  - Starry 6P
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 地平线舱驾融合芯片，媒体称奇瑞风云 T9L 将首搭；尚未取得地平线官方技术资料，按线索登记。
+oem_mappings:
+- brand: 奇瑞/地平线
+  name: 风云 T9L 首搭星空 Starry 6P
+  note: 媒体口径，待官方核实
+regulation:
+  in_regulation: false
+  note: 芯片产品名，未出现在法规文本中。
+evolution:
+- date: '2026-12-19'
+  event: 媒体称全新风云 T9L 将成为全球首款量产搭载星空 Starry 6P 的车型。
+confused_with: []
+related:
+- turing

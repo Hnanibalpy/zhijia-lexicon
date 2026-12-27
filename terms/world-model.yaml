@@ -1,28 +1,36 @@
 id: world-model
 term: 世界模型
 aliases:
-  zh: [VLA]
-  en: [World Model, VLA, Vision-Language-Action]
+  zh:
+  - VLA
+  en:
+  - World Model
+  - VLA
+  - Vision-Language-Action
 category: algorithm
 domain: 市场
-
 std_definition: []
-
-industry_usage: >-
-  世界模型：学习环境与交通参与者动态规律的生成式模型，
-  可在内部推演场景未来演化，用于规划与仿真训练。
-  VLA（Vision-Language-Action）：融合视觉、语言理解与
-  动作输出的多模态模型架构，2024-2025 年起被多家厂商用于
-  智驾系统。各家表述差异较大：理想 MindVLA、蔚来 NWM
-  世界模型（2026-11 迭代至 3.0）、小鹏"图灵"具身智能架构
-  （2026-11 发布，含 VLA 3.0，见 turing）等，具体架构以
-  厂商技术披露为准。
-  该组词当前处于定义快速演化期，引用时需注意厂商语境。
-oem_mappings: []
+industry_usage: 世界模型：学习环境与交通参与者动态规律的生成式模型， 可在内部推演场景未来演化，用于规划与仿真训练。 VLA（Vision-Language-Action）：融合视觉、语言理解与
+  动作输出的多模态模型架构，2024-2025 年起被多家厂商用于 智驾系统。各家表述差异较大：理想 MindVLA、蔚来 NWM 世界模型（2026-11 迭代至 3.0）、小鹏"图灵"具身智能架构
+  （2026-11 发布，含 VLA 3.0，见 turing）等，具体架构以 厂商技术披露为准。 该组词当前处于定义快速演化期，引用时需注意厂商语境。 12/19 蔚来官网确认神玑 NX9031 与
+  NWM 3.0 配合；12/24 新款乐道 L60 搭载神玑 NX9031 + 蔚来世界模型 NMW，支持点到点全域领航、自主进出换电站。
+oem_mappings:
+- brand: 蔚来
+  name: NWM 3.0 × 全新 ET5T
+  note: 官网/媒体口径，2026-12-19
+- brand: 乐道
+  name: NMW × 神玑 NX9031 × 新款乐道 L60
+  note: 2026-12-24 上市
 regulation:
   in_regulation: false
   note: 技术路线词，无标准定义。
 evolution:
-  - { date: "2024", event: "世界模型/VLA 架构进入智驾厂商技术路线发布" }
-confused_with: [e2e]
-related: [e2e, data-loop]
+- date: '2024'
+  event: 世界模型/VLA 架构进入智驾厂商技术路线发布
+- date: '2026-12-24'
+  event: NMW 与神玑 NX9031 新增搭载新款乐道 L60。
+confused_with:
+- e2e
+related:
+- e2e
+- data-loop

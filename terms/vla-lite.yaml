@@ -1,0 +1,27 @@
+id: vla-lite
+term: VLA Lite（蒸馏版）
+aliases:
+  zh:
+  - VLA Lite
+  - 蒸馏版 VLA
+  en:
+  - VLA Lite
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 小鹏蒸馏版 VLA 模型命名，媒体口径；与图灵 VLA 2.0、第二代 VLA 的层级关系待官方核实。
+oem_mappings:
+- brand: 小鹏
+  name: VLA Lite
+  note: 媒体口径
+regulation:
+  in_regulation: false
+  note: 模型版本名，无标准定义。
+evolution:
+- date: '2026-12-23'
+  event: 媒体称小鹏 XOS 6.4.0 涉及 VLA Lite 蒸馏版。
+confused_with:
+- world-model
+related:
+- world-model
+- turing

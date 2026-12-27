@@ -1,0 +1,22 @@
+id: cabin-driving-integration
+term: 舱驾一体
+aliases:
+  zh:
+  - 舱驾一体
+  en:
+  - Cabin-Driving Integration
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 座舱与智驾计算/域控融合的技术路线词；与「舱驾融合芯片」相关但层级不同，建议周审裁定是否独立建条。
+oem_mappings: []
+regulation:
+  in_regulation: false
+  note: 技术路线词，无标准定义。
+evolution:
+- date: '2026-12-23'
+  event: 盖世汽车 12-23 报道舱驾一体路线与产品进展。
+confused_with:
+- horizon-starry-6p
+related:
+- horizon-starry-6p

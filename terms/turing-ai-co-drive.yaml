@@ -1,0 +1,24 @@
+id: turing-ai-co-drive
+term: 图灵 AI 共驾
+aliases:
+  zh:
+  - 图灵 AI 共驾
+  en:
+  - Turing AI Co-Drive
+category: nav-assist
+domain: 市场
+std_definition: []
+industry_usage: 小鹏图灵体系下的人机共驾功能名，媒体口径；与图灵 AI 共驾功能边界待官方说明。
+oem_mappings:
+- brand: 小鹏
+  name: 图灵 AI 共驾
+  note: 盖世汽车 12-23
+regulation:
+  in_regulation: false
+  note: 商品功能名，未出现在法规文本中。
+evolution:
+- date: '2026-12-23'
+  event: 盖世汽车 12-23 报道小鹏图灵 AI 共驾。
+confused_with: []
+related:
+- turing

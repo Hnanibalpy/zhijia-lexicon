@@ -7,8 +7,8 @@ aliases:
 category: nav-assist
 domain: 市场
 std_definition: []
-industry_usage: 吉利集团 2025 年发布的统一智驾命名体系，按算力与传感器配置分 H1 / H3 / H5 / H7 / H9 五档，覆盖吉利银河、领克、极氪品牌。
-  极氪自研分支对外称"浩瀚智驾"。各档位硬件配置不同， 对应的能力边界不同，具体以各车型官方配置说明为准。
+industry_usage: 吉利集团 2025 年发布的统一智驾命名体系，按算力与传感器配置分 H1 / H3 / H5 / H7 / H9 五档，覆盖吉利银河、领克、极氪品牌。 极氪自研分支对外称"浩瀚智驾"。各档位硬件配置不同，
+  对应的能力边界不同，具体以各车型官方配置说明为准。
 oem_mappings:
 - brand: 吉利集团
   name: 千里浩瀚 H1-H9
@@ -16,12 +16,17 @@ oem_mappings:
 - brand: 极氪
   name: 浩瀚智驾
   note: 自研分支，含 NZP 功能
+- brand: 极氪
+  name: 千里浩瀚 H7 × 2027 款极氪 001（Thor-U 700TOPS）
+  note: 2026-12-24 预售，2027-01-08 上市
 regulation:
   in_regulation: false
   note: 商品名，未出现在法规文本中。
 evolution:
 - date: 2025-03
   event: 吉利集团发布千里浩瀚统一智驾命名体系（H1-H9）
+- date: '2026-12-24'
+  event: 2027 款极氪 001 开启预售，Thor-U 700TOPS + 31 感知硬件，支持千里浩瀚 H7 车位到车位领航辅助。
 confused_with:
 - nzp
 related:

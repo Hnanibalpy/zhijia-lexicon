@@ -1,0 +1,23 @@
+id: waymo-driver-6
+term: Waymo Driver 第六代
+aliases:
+  zh:
+  - Waymo Driver 第六代
+  en:
+  - Waymo Driver 6th Gen
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: Waymo 第六代自动驾驶系统命名，媒体口径；与具体车型平台关系待官方资料核实。
+oem_mappings:
+- brand: Waymo
+  name: Waymo Driver 第六代
+  note: The Verge 12-22
+regulation:
+  in_regulation: false
+  note: 企业系统代际名，无标准定义。
+evolution:
+- date: '2026-12-22'
+  event: The Verge 12-22 报道 Waymo Driver 第六代。
+confused_with: []
+related: []

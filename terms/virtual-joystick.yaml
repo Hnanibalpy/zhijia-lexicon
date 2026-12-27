@@ -1,0 +1,24 @@
+id: virtual-joystick
+term: 虚拟摇杆（Cybercab 中控屏移车）
+aliases:
+  zh:
+  - 虚拟摇杆
+  en:
+  - Virtual Joystick
+category: nav-assist
+domain: 市场
+std_definition: []
+industry_usage: Cybercab 中控屏手动挪车控制方式：最高 2 mph（3.2 km/h）、松手自动挂 P 挡、屏幕提示不适用公共道路；来源为车主转述与订阅协议口径，待官方手册核实。
+oem_mappings:
+- brand: 特斯拉
+  name: Cybercab 虚拟摇杆
+  note: IT之家 12-23，协议口径
+regulation:
+  in_regulation: false
+  note: 功能控制方式名，未出现在法规文本中；NHTSA 已就触屏移车问询。
+evolution:
+- date: '2026-12-23'
+  event: IT之家 12-23 报道 Cybercab 中控屏虚拟摇杆移车。
+confused_with: []
+related:
+- cybercab

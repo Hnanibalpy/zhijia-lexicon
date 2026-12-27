@@ -1,0 +1,25 @@
+id: home-garage
+term: Home Garage（到点入库）
+aliases:
+  zh:
+  - 到点入库
+  - Home Garage
+  en:
+  - Home Garage
+category: nav-assist
+domain: 市场
+std_definition: []
+industry_usage: 特斯拉 FSD V15.1.1 新增功能名，媒体称支持到点入库；官方功能说明与开放范围待核实。
+oem_mappings:
+- brand: 特斯拉
+  name: Home Garage
+  note: 媒体口径
+regulation:
+  in_regulation: false
+  note: 功能名，未出现在法规文本中。
+evolution:
+- date: '2026-12-20'
+  event: 媒体称 FSD V15.1.1 新增 Home Garage（到点入库）。
+confused_with: []
+related:
+- fsd
