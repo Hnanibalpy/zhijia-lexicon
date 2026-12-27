@@ -131,7 +131,8 @@
 terms/          词条，一词一文件（YAML）
 SCHEMA.md       词条字段定义、收录标准、写作纪律
 inbox/          新词雷达捕获的候选词
-scripts/        维护脚本（README 词条总览由 build_readme.py 自动生成）
+wiki/           阅读页（一词一页；含 versions 独立版本页），由 build_wiki.py 生成，禁止手改
+scripts/        维护脚本（wiki 阅读页由 build_wiki.py 生成；README 词条总览由 build_readme.py 自动生成）
 ```
 
 ## 贡献

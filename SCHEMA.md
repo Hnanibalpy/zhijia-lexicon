@@ -1,4 +1,4 @@
-# 词条 Schema v0.4
+# 词条 Schema v0.5
 
 每个词条一个 YAML 文件，路径 `terms/<id>.yaml`，`<id>` 用小写英文短横线命名。
 
@@ -37,9 +37,28 @@ evolution:                   # 名词与含义的演进（可选，无据不编�
   - date: "2021-08"          # 时间点，粒度到月或年
     event: "……"            # 该时间点的命名/含义/法规状态变化，须有公开来源
 
+versions:                    # 代际版本（可选）：有版本号迭代的商品名族专用，一条记录两个路由
+  - id: ads-huawei-4         # 版本 slug，全局唯一（= 独立页路由 wiki/ads-huawei-4.md 的文件名）
+    name: 乾崑 ADS 4          # 版本名（官方口径）
+    released: "2025-04"      # 发布时间，粒度到月；未知写 null
+    page: true               # true=生成独立页；false=只在族页版本表留一行
+    upgrades:                # 本版升级要点，只写可核实事实；无据不填
+      - "……"
+    source: "……"            # upgrades 的来源：官方资料/发布活动，媒体口径须注明
+    note: "……"              # 可选：缺失说明等
+
 confused_with: [ads]         # 易混淆词条 id（渲染站点时生成超链接）
 related: [odd, ddt]          # 相关词条 id（同上）
 ```
+
+## versions 字段规则
+
+- 仅用于**有代际迭代的品牌/系统词条**（如 乾崑 ADS 2.0 → 3.0 → 4 → 5）；`version_of` 隐含指向所属词条，不另写。
+- 版本不是独立词条，不单独建 `terms/*.yaml`；由 `scripts/build_wiki.py` 从 `versions` 生成。
+- `oem_mappings` 的行可用 `version: <版本 id>` 标注该车型对应哪个版本，族页版本表的“搭载”与版本页“搭载”由它反查生成，不在别处重复写。
+- 版本发布/首秀事件从 `evolution` 迁入 `versions.released`，`evolution` 只留族级事件（首次亮相、品牌升级、品牌线拆分）。
+- `page: true` 门槛：≥3 条可引来源 + 至少一项本版独有字段；否则 `page: false`，只在族页留摘要。
+- `upgrades` 写"这一版比上一版改了什么"，不写族级定位、不写评价。
 
 ## domain 一级分类
 

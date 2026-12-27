@@ -41,6 +41,81 @@ def link(terms, tid):
     return f"[{label}]({tid}.md)"
 
 
+def render_versions(t):
+    """族页「版本」区块：一条 versions 记录汇总成表；page: true 的版本链到独立页。"""
+    vers = t.get("versions") or []
+    if not vers:
+        return []
+    out = ["## 版本", "", "| 版本 | 发布时间 | 升级要点 | 搭载 |", "|---|---|---|---|"]
+    for v in vers:
+        ups = v.get("upgrades") or []
+        if ups:
+            first = ups[0] if len(ups[0]) <= 30 else ups[0][:29] + "…"
+            brief = first + (f"（共 {len(ups)} 项）" if len(ups) > 1 else "")
+        else:
+            brief = v.get("note") or "待补"
+        brief = brief.replace("|", "｜")
+        carriers = [m.get("name", "") for m in (t.get("oem_mappings") or [])
+                    if m.get("version") == v.get("id")]
+        name = v["name"]
+        if v.get("page"):
+            name = f"**[{name}]({v['id']}.md)**"
+        out.append(
+            f"| {name} | {v.get('released') or '—'} | {brief} | {'、'.join(carriers) or '—'} |"
+        )
+    out.append("")
+    return out
+
+
+def render_version_page(t, v):
+    """独立版本页：同族切换 + 升级要点 + 来源 + 搭载车型（由 oem_mappings.version 反查）。"""
+    vers = t.get("versions") or []
+    out = [f"# {v['name']}", ""]
+    short = v["name"].replace(t["term"], "").strip() or v["name"]
+    out.append(f"> 术语族：[{t['term']}]({t['id']}.md) › {short} · {v.get('released') or '发布时间待补'}")
+    siblings = []
+    for u in vers:
+        if u.get("id") == v.get("id"):
+            siblings.append(f"**{u['name']}**")
+        elif u.get("page"):
+            siblings.append(f"[{u['name']}]({u['id']}.md)")
+        else:
+            siblings.append(u["name"])
+    if siblings:
+        out.append("> 同族版本：" + " · ".join(siblings))
+    out.append("")
+
+    out.append("## 升级要点")
+    out.append("")
+    ups = v.get("upgrades") or []
+    if ups:
+        for u in ups:
+            out.append(f"- {clean(u)}")
+        out.append("")
+    else:
+        out.append("暂无升级要点记录。")
+        out.append("")
+    if v.get("note"):
+        out.append(f"> {v['note']}")
+        out.append("")
+    if v.get("source"):
+        out.append(f"来源：{clean(v['source'])}")
+        out.append("")
+
+    carriers = [m for m in (t.get("oem_mappings") or []) if m.get("version") == v.get("id")]
+    out.append("## 搭载")
+    out.append("")
+    if carriers:
+        out.append("| 品牌 | 商品名 | 备注 |")
+        out.append("|---|---|---|")
+        for m in carriers:
+            out.append(f"| {m.get('brand','')} | {m.get('name','')} | {m.get('note','')} |")
+    else:
+        out.append("暂无收录搭载车型。")
+    out.append("")
+    return "\n".join(out)
+
+
 def render(t, terms):
     a = t.get("aliases") or {}
     zh, en = a.get("zh") or [], a.get("en") or []
@@ -84,6 +159,8 @@ def render(t, terms):
         out.append("")
         out.append(clean(t["industry_usage"]))
         out.append("")
+
+    out.extend(render_versions(t))
 
     oems = t.get("oem_mappings") or []
     if oems:
@@ -134,10 +211,16 @@ def render(t, terms):
 def main():
     terms = load_terms()
     os.makedirs(WIKI, exist_ok=True)
+    vpages = 0
     for t in terms.values():
         with open(os.path.join(WIKI, f"{t['id']}.md"), "w", encoding="utf-8", newline="\n") as f:
             f.write(render(t, terms))
-    print(f"wiki/ 已生成 {len(terms)} 页")
+        for v in t.get("versions") or []:
+            if v.get("page"):
+                with open(os.path.join(WIKI, f"{v['id']}.md"), "w", encoding="utf-8", newline="\n") as f:
+                    f.write(render_version_page(t, v))
+                vpages += 1
+    print(f"wiki/ 已生成 {len(terms)} 词条页 + {vpages} 版本页")
 
 
 if __name__ == "__main__":
