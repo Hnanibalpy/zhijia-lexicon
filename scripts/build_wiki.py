@@ -72,18 +72,10 @@ def render_schemes(t):
     schemes = t.get("schemes") or []
     if not schemes:
         return []
-    vmap = {v["id"]: v for v in (t.get("versions") or [])}
-    out = ["## 方案档位", "", "| 方案 | 所属版本 | 说明 |", "|---|---|---|"]
+    out = ["## 方案档位", "", "| 方案 | 说明 |", "|---|---|"]
     for s in schemes:
-        v = vmap.get(s.get("version"))
-        if v is None:
-            vlabel = s.get("version") or "—"
-        elif v.get("page"):
-            vlabel = f"[{v['name']}]({v['id']}.md)"
-        else:
-            vlabel = v["name"]
         note = (s.get("note") or "—").replace("|", "｜")
-        out.append(f"| {s['name']} | {vlabel} | {note} |")
+        out.append(f"| {s['name']} | {note} |")
     out.append("")
     return out
 

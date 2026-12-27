@@ -22,12 +22,12 @@
 
 ## 方案档位
 
-| 方案 | 所属版本 | 说明 |
-|---|---|---|
-| 乾崑 ADS Ultra | [乾崑 ADS 4](ads-huawei-4.md) | ADS 4 四档方案中的旗舰档，搭载高速 L3 商用方案；其余三档名称待补 |
-| 乾崑 ADS Max | [乾崑 ADS 5](ads-huawei-5.md) | — |
-| 乾崑 ADS Pro | [乾崑 ADS 5](ads-huawei-5.md) | 媒体称“ADS 5 Pro”；华境 S 五座版首搭（媒体口径，含舱内激光雷达 Limera） |
-| 乾崑 ADS SE | [乾崑 ADS 5](ads-huawei-5.md) | — |
+| 方案 | 说明 |
+|---|---|
+| 乾崑 ADS Ultra | ADS 4 四档方案中的旗舰档，搭载高速 L3 商用方案；其余三档名称待补 |
+| 乾崑 ADS Max | — |
+| 乾崑 ADS Pro | 媒体称“ADS 5 Pro”；华境 S 五座版首搭（媒体口径，含舱内激光雷达 Limera） |
+| 乾崑 ADS SE | — |
 
 ## 车企映射
 

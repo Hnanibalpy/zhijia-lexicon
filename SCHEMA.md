@@ -50,7 +50,7 @@ versions:                    # 代际版本（可选）：有版本号迭代的�
 schemes:                     # 方案档位（可选）：同一代际内的配置分档，不是版本，不单独成页
   - id: ads-huawei-5-pro      # 方案 slug，全局唯一
     name: 乾崑 ADS Pro         # 方案名（官方口径）
-    version: ads-huawei-5     # 必填，指向 versions[].id
+    version: ads-huawei-5     # 仅内部归档：决定该方案出现在哪一代版本页；族页「方案档位」表不显示所属版本
     note: "媒体称 ADS 5 Pro；华境 S 五座版首搭"  # 可选：媒体别名、首发车型等
 
 confused_with: [ads]         # 易混淆词条 id（渲染站点时生成超链接）
