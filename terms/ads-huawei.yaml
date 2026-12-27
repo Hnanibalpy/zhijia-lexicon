@@ -13,11 +13,11 @@ std_definition: []
 industry_usage: 华为智驾系统的商品名，原称 HUAWEI ADS（Advanced Driving System）， 2024 年起品牌升级为"乾崑智驾"，系统称乾崑 ADS，按代际迭代
   （ADS 2.0 → 3.0 → 4 → 5）。功能层面对外使用 NCA（智驾领航辅助）。 搭载于鸿蒙智行各品牌及阿维塔、深蓝等合作车型，另有零部件 供应商模式（HI / HI Plus）输出。2026
   年 11 月华为乾崑生态大会发布 智驾新品牌"星驰"（见 xingchi），形成乾崑/星驰双产品线。 注意：其缩写与标准术语 ADS（Automated Driving System， 专指 L3 及以上系统）相同，但二者含义不同，引用时需区分语境。
-  12/18—12/19 媒体线新增 ADS 5 Pro 首搭华境 S 五座版（含舱内激光雷达 Limera）、ADS 5 搭载启境 GX7 / 奕境 X9、CAS 5.0 全向防碰撞；均待官方资料核实。
+  2026-11 官方明确双品牌分工：乾崑 ADS 未来主要面向自动驾驶，星驰专注辅助驾驶；ADS 5 已随问界新 M7、岚图泰山纯电版等车型亮相/搭载。
 versions:
 - id: ads-huawei-2
   name: 乾崑 ADS 2.0
-  released: '2023-04'
+  released: 2023-04
   page: false
   upgrades:
   - 提出不依赖高精地图的方案
@@ -29,7 +29,7 @@ versions:
   note: 发布月份与升级要点待补（库内仅记代际序列）
 - id: ads-huawei-4
   name: 乾崑 ADS 4
-  released: '2025-04'
+  released: 2025-04
   page: true
   upgrades:
   - 采用 WEWA 架构（云端世界引擎 + 车端世界行为模型），端到端时延降低 50%、通行效率提升 20%、重刹率降低 30%
@@ -39,7 +39,7 @@ versions:
   source: 华为乾崑智能技术大会（上海，2025-04-22）；华为官网新闻稿 auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch/
 - id: ads-huawei-5
   name: 乾崑 ADS 5
-  released: '2026-11'
+  released: 2026-11
   page: true
   upgrades:
   - 采用 WEWA 2.0 架构：云端引入多智能体博弈与在线强化学习，车端世界行为模型引入安全风险场
@@ -81,12 +81,18 @@ regulation:
 evolution:
 - date: 2021-04
   event: HUAWEI ADS 首次亮相（极狐阿尔法 S HI 版）
+- date: 2023-04
+  event: ADS 2.0 发布，提出不依赖高精地图方案
 - date: 2024-04
   event: 品牌升级为“乾崑智驾”
+- date: 2025-04
+  event: 乾崑 ADS 4 发布
 - date: 2026-11
-  event: 乾崑生态大会发布智驾新品牌“星驰”（见 xingchi）
-- date: '2026-12-19'
-  event: ADS 5 新增华境 S 五座版、启境 GX7、奕境 X9 搭载关系（媒体口径）。
+  event: 乾崑生态大会发布智驾新品牌“星驰”；ADS 5 随问界新 M7 预售亮相
+- date: '2026-11-26'
+  event: 官方明确乾崑 ADS 面向自动驾驶、星驰专注辅助驾驶
+- date: '2026-12-15'
+  event: 问界新 M7 上市搭载 ADS 5，岚图泰山纯电版搭载 ADS 5 + WEWA 2.0
 confused_with:
 - ads
 - nca
