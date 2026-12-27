@@ -33,7 +33,7 @@ versions:
   page: true
   upgrades:
   - 采用 WEWA 架构（云端世界引擎 + 车端世界行为模型），端到端时延降低 50%、通行效率提升 20%、重刹率降低 30%
-  - 共四个版本，ADS Ultra 旗舰版搭载高速 L3 商用方案
+  - 分四个方案档位，其中 ADS Ultra 旗舰版搭载高速 L3 商用方案
   - 全维防碰撞系统升级至 CAS 4.0；首发高精度固态激光雷达、舱内激光视觉传感器、分布式毫米波雷达
   - 车位到车位升级：支持高速收费站 ETC 通行、泊车代驾 VPD 切换
   source: 华为乾崑智能技术大会（上海，2025-04-22）；华为官网新闻稿 auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch/
@@ -45,23 +45,16 @@ versions:
   - 采用 WEWA 2.0 架构：云端引入多智能体博弈与在线强化学习，车端世界行为模型引入安全风险场
   - 全维防碰撞系统升级至 CAS 5.0，安全目标由五维扩展至六维；首发人驾防御性降速、自动防追尾辅助 ARCP、座椅联动防护
   - 车位到车位 3.0，扩大可激活场景（城乡道路、园区等）
-  - 系列化配置分为 ADS Max / ADS Pro / ADS SE
+  - 系列化方案分为 ADS Max / ADS Pro / ADS SE
   source: 华为乾崑生态大会 2026（广州，2026-11-26）；华为官网 ADS 5 产品页 auto.huawei.com/cn/ads
-- id: ads-huawei-5-pro
-  name: 乾崑 ADS 5 Pro
-  released: '2026-12'
-  page: false
-  upgrades:
-  - 首搭华境 S 五座版，含舱内激光雷达 Limera
-  source: 媒体口径（2026-12-18—19），待官方资料核实
 oem_mappings:
 - brand: 华为
   name: 乾崑 ADS
   note: 功能名 NCA；版本号持续迭代
 - brand: 华境
   name: 乾崑 ADS 5 Pro × 华境 S 五座版
-  note: 媒体口径，含 Limera 舱内激光雷达
-  version: ads-huawei-5-pro
+  note: 媒体口径；ADS 5 Pro 为方案名（非代际版本），含 Limera 舱内激光雷达
+  version: ads-huawei-5
 - brand: 启境/奕境
   name: 乾崑 ADS 5 × 启境 GX7 / 奕境 X9
   note: 媒体口径
