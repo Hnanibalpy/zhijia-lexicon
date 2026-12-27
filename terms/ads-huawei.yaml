@@ -47,6 +47,21 @@ versions:
   - 车位到车位 3.0，扩大可激活场景（城乡道路、园区等）
   - 系列化方案分为 ADS Max / ADS Pro / ADS SE
   source: 华为乾崑生态大会 2026（广州，2026-11-26）；华为官网 ADS 5 产品页 auto.huawei.com/cn/ads
+schemes:
+- id: ads-huawei-4-ultra
+  name: 乾崑 ADS Ultra
+  version: ads-huawei-4
+  note: ADS 4 四档方案中的旗舰档，搭载高速 L3 商用方案；其余三档名称待补
+- id: ads-huawei-5-max
+  name: 乾崑 ADS Max
+  version: ads-huawei-5
+- id: ads-huawei-5-pro
+  name: 乾崑 ADS Pro
+  version: ads-huawei-5
+  note: 媒体称“ADS 5 Pro”；华境 S 五座版首搭（媒体口径，含舱内激光雷达 Limera）
+- id: ads-huawei-5-se
+  name: 乾崑 ADS SE
+  version: ads-huawei-5
 oem_mappings:
 - brand: 华为
   name: 乾崑 ADS
@@ -55,6 +70,7 @@ oem_mappings:
   name: 乾崑 ADS 5 Pro × 华境 S 五座版
   note: 媒体口径；ADS 5 Pro 为方案名（非代际版本），含 Limera 舱内激光雷达
   version: ads-huawei-5
+  scheme: ads-huawei-5-pro
 - brand: 启境/奕境
   name: 乾崑 ADS 5 × 启境 GX7 / 奕境 X9
   note: 媒体口径

@@ -12,6 +12,12 @@
 
 来源：华为乾崑智能技术大会（上海，2025-04-22）；华为官网新闻稿 auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch/
 
+## 方案档位
+
+| 方案 | 说明 |
+|---|---|
+| 乾崑 ADS Ultra | ADS 4 四档方案中的旗舰档，搭载高速 L3 商用方案；其余三档名称待补 |
+
 ## 搭载
 
 暂无收录搭载车型。

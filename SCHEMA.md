@@ -47,6 +47,12 @@ versions:                    # 代际版本（可选）：有版本号迭代的�
     source: "……"            # upgrades 的来源：官方资料/发布活动，媒体口径须注明
     note: "……"              # 可选：缺失说明等
 
+schemes:                     # 方案档位（可选）：同一代际内的配置分档，不是版本，不单独成页
+  - id: ads-huawei-5-pro      # 方案 slug，全局唯一
+    name: 乾崑 ADS Pro         # 方案名（官方口径）
+    version: ads-huawei-5     # 必填，指向 versions[].id
+    note: "媒体称 ADS 5 Pro；华境 S 五座版首搭"  # 可选：媒体别名、首发车型等
+
 confused_with: [ads]         # 易混淆词条 id（渲染站点时生成超链接）
 related: [odd, ddt]          # 相关词条 id（同上）
 ```
@@ -58,7 +64,9 @@ related: [odd, ddt]          # 相关词条 id（同上）
 - `oem_mappings` 的行可用 `version: <版本 id>` 标注该车型对应哪个版本，族页版本表的“搭载”与版本页“搭载”由它反查生成，不在别处重复写。
 - 版本发布/首秀事件从 `evolution` 迁入 `versions.released`，`evolution` 只留族级事件（首次亮相、品牌升级、品牌线拆分）。
 - `page: true` 门槛：≥3 条可引来源 + 至少一项本版独有字段；否则 `page: false`，只在族页留摘要。
-- 方案名/配置档位（如 ADS 5 Pro、ADS Max、ADS SE、ADS Ultra）**不是版本**，不进 `versions`；写在 `industry_usage` 或 `oem_mappings` 备注里。
+- 方案名/配置档位（如 ADS 5 Pro、ADS Max、ADS SE、ADS Ultra）**不是版本**，不进 `versions`；统一收进族级 `schemes`，用 `version` 挂到所属代际。
+- `schemes[].version` 必须指向存在的版本 id；族页渲染「方案档位」表，版本页只显示属于该代的方案。
+- `oem_mappings` 的行可用 `scheme: <方案 id>` 标注具体方案档位（如华境 S 五座版 → ADS 5 Pro）。
 - `upgrades` 写"这一版比上一版改了什么"，不写族级定位、不写评价。
 
 ## domain 一级分类

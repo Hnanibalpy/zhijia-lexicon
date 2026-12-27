@@ -67,6 +67,27 @@ def render_versions(t):
     return out
 
 
+def render_schemes(t):
+    """族页「方案档位」区块：方案名≠版本，挂到所属代际；方案不单独成页。"""
+    schemes = t.get("schemes") or []
+    if not schemes:
+        return []
+    vmap = {v["id"]: v for v in (t.get("versions") or [])}
+    out = ["## 方案档位", "", "| 方案 | 所属版本 | 说明 |", "|---|---|---|"]
+    for s in schemes:
+        v = vmap.get(s.get("version"))
+        if v is None:
+            vlabel = s.get("version") or "—"
+        elif v.get("page"):
+            vlabel = f"[{v['name']}]({v['id']}.md)"
+        else:
+            vlabel = v["name"]
+        note = (s.get("note") or "—").replace("|", "｜")
+        out.append(f"| {s['name']} | {vlabel} | {note} |")
+    out.append("")
+    return out
+
+
 def render_version_page(t, v):
     """独立版本页：同族切换 + 升级要点 + 来源 + 搭载车型（由 oem_mappings.version 反查）。"""
     vers = t.get("versions") or []
@@ -100,6 +121,16 @@ def render_version_page(t, v):
         out.append("")
     if v.get("source"):
         out.append(f"来源：{clean(v['source'])}")
+        out.append("")
+
+    schemes = [s for s in (t.get("schemes") or []) if s.get("version") == v.get("id")]
+    if schemes:
+        out.append("## 方案档位")
+        out.append("")
+        out.append("| 方案 | 说明 |")
+        out.append("|---|---|")
+        for s in schemes:
+            out.append(f"| {s['name']} | {(s.get('note') or '—').replace('|', '｜')} |")
         out.append("")
 
     carriers = [m for m in (t.get("oem_mappings") or []) if m.get("version") == v.get("id")]
@@ -161,6 +192,7 @@ def render(t, terms):
         out.append("")
 
     out.extend(render_versions(t))
+    out.extend(render_schemes(t))
 
     oems = t.get("oem_mappings") or []
     if oems:
