@@ -1,0 +1,28 @@
+id: wewa
+term: WEWA
+aliases:
+  zh:
+  - 世界引擎+世界行为模型架构
+  en:
+  - WEWA
+category: algorithm
+domain: 市场
+std_definition: []
+industry_usage: 华为乾崑智驾与星驰辅助驾驶共用的云端训练/数据底座架构，官方给出的全称为“世界引擎+世界行为模型”。新闻雷达中的“WEWA 2.0”为媒体级线索，待官方版本说明核实。
+oem_mappings:
+- brand: 华为
+  name: 乾崑智驾/星驰
+  note: 与 ADS 5、星驰辅助驾驶共用技术底座
+regulation:
+  in_regulation: false
+  note: 厂商架构名，不是标准术语；不得据此推断已达 L3 或以上能力。
+evolution:
+- date: '2026-11-26'
+  event: 华为官网首次给出 WEWA 全称与同源架构说明
+- date: '2026-12-08'
+  event: 媒体报道 WEWA 2.0，版本口径待官方核实
+confused_with: []
+related:
+- world-model
+- ads-huawei
+- xingchi
